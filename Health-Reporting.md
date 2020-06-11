@@ -20,5 +20,5 @@ The current 18F team consists of:
 
 ## What we're building
 
-### [The MES health framework](https://github.com/18F/cms-oversight/wiki/About-the-MES-health-framework)
+### [[The MES health framework]]
 We are developing a standard approach to **continuously assess and visualize the health of states’ Medicaid Enterprise Systems (MES)** and the individual components that comprise them, to **empower CMS to make consistent and informed decisions** about when & where to direct technical assistance & future investment to measurably improve outcomes for Medicaid beneficiaries, providers, and administrators.
