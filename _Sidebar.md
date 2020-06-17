@@ -1,14 +1,14 @@
 ## Health Reporting
 ### About the framework
 
-- [Overall vision & goals](https://github.com/18F/cms-oversight/wiki/About-the-MES-health-framework)
+- [Overall vision & goals](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/The-MES-health-framework)
 - User needs & pain points
-- [MES Health Tracker hypotheses](https://github.com/18F/cms-oversight/wiki/Product-hypotheses#hypotheses-about-the-mes-health-tracker)
-- [MES Health Rubric hypotheses](https://github.com/18F/cms-oversight/wiki/product-hypotheses#hypotheses-about-the-mes-health-rubric)
+- [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
+- [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
 ### Research & testing
 
-- [MES Health Tracker research findings (Apr '20)](https://github.com/18F/cms-oversight/wiki/Research-and-Prototyping-Findings)
-- [MES Health Rubric research plan (Jun '20)](https://github.com/18F/cms-oversight/wiki/MES-Health-Rubric-Testing-Plan)
+- [MES Health Tracker research findings (Apr '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Research-and-Prototyping-Findings#round-1-testing-mes-health-tracker-v1-march--april-2020)
+- [MES Health Rubric research plan (Jun '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-testing-plan)
 
 ## Certification Refinement
 - [placeholder]
