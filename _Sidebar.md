@@ -2,9 +2,9 @@
 ### About the framework
 
 - [Overall vision & goals](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/The-MES-health-framework)
-- [Biweekly Ship](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 - [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
 - [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
+- [Biweekly Shipmail](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 
 
 ### Research & testing
