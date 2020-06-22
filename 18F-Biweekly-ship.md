@@ -4,7 +4,9 @@ Hi folks,
 
 We’ve all felt an increased responsibility to focus on our roles in our communities during these incredibly trying few weeks, and have had to extend extra patience and support to ourselves and each other during this turbulent time. But despite our attention being pulled in many directions, we’ve still made solid progress together these last few weeks, iterating on the MES health rubric in collaboration with our SO pilot partners, and experimenting with tools and methods to increase visibility and collaboration across teams. 
 
-![A screenshot of a research mural showing themes from the first round of research on the MES health rubric](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/rubric_research_r1.png)
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/rubric_research_r1.png" width="75%" alt="A screenshot of a sticky notes showing themes from the first round of research on the MES health rubric]">
+</p>
 
 **Completed**
 * Sought input from our 18F engineering & acquisitions colleagues on our core health indicators and funding request & procurement assessment guide drafts
@@ -31,7 +33,10 @@ As we move into Memorial Day weekend we hope you all are able to rest and rechar
 
 Approaching the rubric we decided to build from previous 18F + CMS work (especially the Rosetta Stone) as well as gold standard resources from around government that can be combined and customized into an actionable day-to-day tool for State Officers. 
 
-![A diagram showing where themes from our best practice research overlapped](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/best_practices_themes.png)
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/best_practices_themes.png" width="75%" alt="A diagram showing where themes from our best practice research overlapped">
+</p>
+
 **Completed**
 * Reviewed existing 18F and government resources (CIO Digital Services Playbook, GDS’s Service Standard, and GDS’s Technology Code of Practice ) as well as the Characteristics of Success MITRE created to inform the rubric.
 * Synthesized the above into four core indicators (work in progress!) that State Officers could look for across any interaction with their states. We also started exploring funding request specific indicators (work in progress). 
@@ -61,7 +66,11 @@ Hi folks,
 
 It’s been a quiet couple of weeks on this project while we waited for the agreement to be signed, but we’ve been back in action this week, picking back up on synthesizing next steps from our State Officer workshops testing the MES Health Tracker, and participating in this week’s cross-org collaboration workshop.
 
-![A screenshot showing a group of sticky notes describing how SOs currently use APDs to assess health](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/MES_visualization_research_findings.png)
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/MES_visualization_research_findings.png" width="75%" alt="A screenshot showing a group of sticky notes describing how SOs currently use APDs to assess health">
+</p>
+
 **Completed**
 * Began working with Tammy and Dion to support Vermont's IAPD review and identify lessons can be incorporated into the health rubric
 * Research synthesis of our recent workshops with State Officers
@@ -129,7 +138,7 @@ In the meantime though, we’re happy to report on some positive progress over t
 
 
 <p align="center">
-<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/MES_visualization1.png" width="50%" alt="Diagrams showing the first attempt to visualize states' MES with State Officers">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/MES_visualization1.png" width="75%" alt="Diagrams showing the first attempt to visualize states' MES with State Officers">
 </p>
 
 
