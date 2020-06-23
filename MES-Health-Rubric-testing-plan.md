@@ -37,12 +37,13 @@ Send relevant content to folks in advance for review with the following question
 * Are the things we pulled out the most critical things? What’s missing? What feels not that important?
 * If you had to single out the top ~5 things that would have the most impact on success, what would they be?
 * Do any of the proposals have negative consequences we should consider? What are they? Are they enough to reconsider the proposal? 
+
 Hold 1hr sessions with individual SMEs to discuss 
 
-**Method B:** Later draft larger group feedback sessions
-Capture: 
+**Method B:** Later, facilitate larger, group feedback sessions to capture feedback on the following questions: 
 * Do these feel aligned with 18F’s current best practices? 
 * Do any of the proposals have negative consequences we should consider? What are they? Are they enough to reconsider the proposal? 
+
 Hold 1hr sessions with SME groups to discuss 
 
 
