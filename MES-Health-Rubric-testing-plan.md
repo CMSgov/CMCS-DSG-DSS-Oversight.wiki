@@ -40,14 +40,14 @@ Send relevant content to folks in advance for review with the following question
 
 Hold 1hr sessions with individual SMEs to discuss 
 
-**Method B:** Later, facilitate larger, group feedback sessions to capture feedback on the following questions: 
+**Method B:** Later, facilitate larger, group sessions to capture feedback on the following questions: 
 * Do these feel aligned with 18F’s current best practices? 
 * Do any of the proposals have negative consequences we should consider? What are they? Are they enough to reconsider the proposal? 
 
 Hold 1hr sessions with SME groups to discuss 
 
 
-### From Nick & Liz: 
+### From DSG leadership: 
 **We want to learn:** do they feel comfortable putting these forward as the most important signals for SOs to watch for? What feels missing? Does anything feel extraneous?
 
 **Method:** Regular Tuesday + Thursday collaboration sessions 
