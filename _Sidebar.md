@@ -4,13 +4,14 @@
 - [Overall vision & goals](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/The-MES-health-framework)
 - [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
 - [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
-- [Biweekly Shipmail](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
+- [Biweekly project updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 
 
 ### Research & testing
 
 - [MES Health Tracker research findings (Apr '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Research-and-Prototyping-Findings#round-1-testing-mes-health-tracker-v1-march--april-2020)
 - [MES Health Rubric research plan (Jun '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-testing-plan)
+- [MES Health Rubric research findings (Jun '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Jun-'20))
 
 ## Certification Refinement
 - [placeholder]
