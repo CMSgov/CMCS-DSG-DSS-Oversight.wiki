@@ -1,3 +1,31 @@
+## 7/2/20
+
+Hi folks, 
+We’re hoping this message finds you heading into a restful long weekend. It’s been a busy few weeks of synthesizing research, digging into communications and change management, and iterating on the assessment guide for projects in active development. We’re so excited about the progress we are making together and the effort we see going into coordinating this huge effort! 
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/communications-outline.png" width="75%" alt="A screenshot of a diagram outlining a communications strategy of leadership sets the vision, participating SOs onboard to the why, participating states get onboarded, and SOs + pilot states work together to pilot]">
+</p>
+
+**Completed**
+* [Synthesized and identified next steps](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Jun-'20)) from testing the first iteration of the MES health rubric with State Officers, DSG leaders, and 18F experts
+* Started outlining a [preliminary communication strategy](https://app.mural.co/t/gsa6/m/gsa6/1593055020698/cc48bb9dda84c36e1eca768242bc520217815f64) for socializing the MES health framework with SOs and statesSuggested language for the CIB related to ongoing health reporting
+* Gathered resources and best practices for framing organizational changes and developing content governance Used findings from our user research to iterate on the [health rubric for active development](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2)
+
+**Upcoming**
+*Onboarding an 18F Content Strategist to the team(!) to support the Communication/Orange team’s work on content strategy & governance
+*Preparing to pilot the health rubric for active development with our SO pilot partnersContinuing to iterate on the communication strategy
+*Joining MES Oversight collaboration calls 
+
+**Weekend reading**
+Here are a few resources we shared with Liz & Nick this week about content governance:
+* Blog post: [A four step template road map for good content governance](https://gathercontent.com/blog/a-four-step-road-map-for-good-content-governance)
+* Blog post: [Why content governance is important and how to make it happen](https://gathercontent.com/blog/why-content-governance-is-important-and-how-to-make-it-happen)
+* Podcast episode: [The power of content governance](https://ellessmedia.com/csi/blaine-kyllo/)
+
+Hope you're able to fit in some gardening, cooking, adventures, and rest this weekend!
+Amy & Alex
+
 ## 6/12/20
 
 Hi folks, 
