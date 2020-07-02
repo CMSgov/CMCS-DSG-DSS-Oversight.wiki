@@ -13,9 +13,9 @@ We’re hoping this message finds you heading into a restful long weekend. It’
 * Gathered resources and best practices for framing organizational changes and developing content governance Used findings from our user research to iterate on the [health rubric for active development](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2)
 
 **Upcoming**
-*Onboarding an 18F Content Strategist to the team(!) to support the Communication/Orange team’s work on content strategy & governance
-*Preparing to pilot the health rubric for active development with our SO pilot partnersContinuing to iterate on the communication strategy
-*Joining MES Oversight collaboration calls 
+* Onboarding an 18F Content Strategist to the team(!) to support the Communication/Orange team’s work on content strategy & governance
+* Preparing to pilot the health rubric for active development with our SO pilot partnersContinuing to iterate on the communication strategy
+* Joining MES Oversight collaboration calls 
 
 **Weekend reading**
 Here are a few resources we shared with Liz & Nick this week about content governance:
