@@ -1,6 +1,7 @@
 ## 7/2/20
 
 Hi folks, 
+
 We’re hoping this message finds you heading into a restful long weekend. It’s been a busy few weeks of synthesizing research, digging into communications and change management, and iterating on the assessment guide for projects in active development. We’re so excited about the progress we are making together and the effort we see going into coordinating this huge effort! 
 
 <p align="center">
@@ -24,7 +25,8 @@ Here are a few resources we shared with Liz & Nick this week about content gover
 * Podcast episode: [The power of content governance](https://ellessmedia.com/csi/blaine-kyllo/)
 
 Hope you're able to fit in some gardening, cooking, adventures, and rest this weekend!
-- Amy & Alex
+
+Amy & Alex
 
 ## 6/12/20
 
