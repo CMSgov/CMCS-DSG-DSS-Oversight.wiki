@@ -24,7 +24,7 @@ Here are a few resources we shared with Liz & Nick this week about content gover
 * Podcast episode: [The power of content governance](https://ellessmedia.com/csi/blaine-kyllo/)
 
 Hope you're able to fit in some gardening, cooking, adventures, and rest this weekend!
-Amy & Alex
+- Amy & Alex
 
 ## 6/12/20
 
