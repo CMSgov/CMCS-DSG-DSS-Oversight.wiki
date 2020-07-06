@@ -9,16 +9,19 @@ We’re hoping this message finds you heading into a restful long weekend. It’
 </p>
 
 **Completed**
+
 * [Synthesized and identified next steps](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Jun-'20)) from testing the first iteration of the MES health rubric with State Officers, DSG leaders, and 18F experts
 * Started outlining a [preliminary communication strategy](https://app.mural.co/t/gsa6/m/gsa6/1593055020698/cc48bb9dda84c36e1eca768242bc520217815f64) for socializing the MES health framework with SOs and statesSuggested language for the CIB related to ongoing health reporting
 * Gathered resources and best practices for framing organizational changes and developing content governance Used findings from our user research to iterate on the [health rubric for active development](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2)
 
 **Upcoming**
+
 * Onboarding an 18F Content Strategist to the team(!) to support the Communication/Orange team’s work on content strategy & governance
 * Preparing to pilot the health rubric for active development with our SO pilot partnersContinuing to iterate on the communication strategy
 * Joining MES Oversight collaboration calls 
 
 **Weekend reading**
+
 Here are a few resources we shared with Liz & Nick this week about content governance:
 * Blog post: [A four step template road map for good content governance](https://gathercontent.com/blog/a-four-step-road-map-for-good-content-governance)
 * Blog post: [Why content governance is important and how to make it happen](https://gathercontent.com/blog/why-content-governance-is-important-and-how-to-make-it-happen)
@@ -39,12 +42,14 @@ We’ve all felt an increased responsibility to focus on our roles in our commun
 </p>
 
 **Completed**
+
 * Sought input from our 18F engineering & acquisitions colleagues on our core health indicators and funding request & procurement assessment guide drafts
 * Kicked off our pilot partnership with Carenza
 * Received preliminary feedback on our core health indicators and assessment guides from our SO pilot partners
 * Aligned with the Health Team on the initial scope of health indicator language to include in the upcoming CMS Informational Bulletin (CIB)
 
 **Upcoming**
+
 * Synthesizing feedback from our 18F colleagues & SO pilot partners and iterating on the health rubric materials
 * Testing health assessment guides with our SO pilot partners in the context of current VT & NY APD reviews
 * Developing specific language to set expectations around evaluating ongoing health indicators for the upcoming CIB
@@ -52,6 +57,7 @@ We’ve all felt an increased responsibility to focus on our roles in our commun
 * Getting our working docs and task tracker migrated into the shared DSG repo
 
 Thanks for all your hard work, and please take care of yourselves this weekend!
+
 Alex & Amy
 
 
@@ -68,26 +74,33 @@ Approaching the rubric we decided to build from previous 18F + CMS work (especia
 </p>
 
 **Completed**
+
 * Reviewed existing 18F and government resources (CIO Digital Services Playbook, GDS’s Service Standard, and GDS’s Technology Code of Practice ) as well as the Characteristics of Success MITRE created to inform the rubric.
 * Synthesized the above into four core indicators (work in progress!) that State Officers could look for across any interaction with their states. We also started exploring funding request specific indicators (work in progress). 
 * Drafted a plan for collecting feedback and expertise from around 18F and State Officers. 
 
 **Upcoming**
+
 Iterating on the drafts by:
+
 * Gathering expertise from around 18F
 * Adding specific indicators for interactions like APD reviews and Demos 
 * Collecting feedback from State Officers we’re already working with
 
 **Need from CMS**
+
 * Please let us know if there is any prep work we need to do before Wednesday’s large group meeting!
 
 **Upcoming OOO time:**
-Amy is OOO 1- 4pm ET June 9-11
+
+* Amy is OOO 1- 4pm ET June 9-11
 
 **Weekend reading:**
-Orbiting the Giant Hairball — An oldie but a goodie. Amy recommends this book as a humorous and creative way to think about operating in (or outside of?) complex environments with a lot of bureaucracy. 
+
+* [Orbiting the Giant Hairball](https://www.fastcompany.com/32950/how-your-company-giant-hairball) — An oldie but a goodie. Amy recommends this book as a humorous and creative way to think about operating in (or outside of?) complex environments with a lot of bureaucracy. 
 
 Thanks, all,
+
 Amy & Alex
 
 ## 5/8/20
@@ -102,25 +115,31 @@ It’s been a quiet couple of weeks on this project while we waited for the agre
 </p>
 
 **Completed**
+
 * Began working with Tammy and Dion to support Vermont's IAPD review and identify lessons can be incorporated into the health rubric
 * Research synthesis of our recent workshops with State Officers
 * Spun up public repo: task tracker, wiki for sharing project documentation
 * Sketched out a quick diagram to try to answer the question Alex asked in Wednesday’s workshop about connecting projects to the problems to be solved, building upon our prior work together from the fall 
 
 **Upcoming**
-Working on health rubric for State Officers
+
+* Working on health rubric for State Officers
 
 **Need from CMS**
-We had talked previously about creating a Slack for cross-project collaboration. That would be very helpful.
+
+* We had talked previously about creating a Slack for cross-project collaboration. That would be very helpful.
 
 **Upcoming OOO time:**
+
 * Alex is OOO from 1-4pm ET May 19-21
 * Amy is OOO 1-4pm ET June 9-11
 
 **Weekend reading:**
-Switch — Alex finished this book last week on making changes stick in organizations, and would highly recommend it for its relevance to our work together sparking lasting change on the SO team!
+
+* [Switch](https://www.forbes.com/2010/06/02/change-management-chip-dan-heath-leadership-managing-switch.html#3c9d8e43c228) — Alex finished this book last week on making changes stick in organizations, and would highly recommend it for its relevance to our work together sparking lasting change on the SO team!
 
 Thanks, all,
+
 Amy & Alex
 
 
@@ -135,6 +154,7 @@ While we wait for the agreement to be signed, Amy & I have reserved enough hours
 
 
 **Completed**
+
 * Facilitated the first cross-team collaboration workshop with the MITRE & Mathematica teams. 
 * We came away with an updated MES lifecycle diagram, 15 project briefs, and newfound clarity on the need for some prioritization & consolidation amongst our related efforts (as well as some clear next steps!)
 * Tested the MES Health Tracker with 4 more State Officers. Got super illuminating feedback that we’ll aim to synthesize and share later this week!
@@ -145,17 +165,20 @@ While we wait for the agreement to be signed, Amy & I have reserved enough hours
 * Meeting with Ed & the MITRE team on Thursday to coordinate on APD-related efforts.
 
 **Needs from CMS**
+
 * Julie/Ed/Nick: clarity on your goals for the next cross-team collaboration workshop (on May 6), and who’s on deck to facilitate that
 * Nick & Liz: pulling research insights into this Mural by EOD tomorrow (Tues) in prep for our workshop
 * Julie/Ed/Nick: sharing your mental map of how projects should relate to each other & relative priority of each (including who at CMS will own/drive each cluster)
 * TBD @ CMS: get 18F, MITRE & Mathematica teams into a shared channel in CMS’s Slack
 
 **Upcoming OOO time:**
-* ****Amy is OOO Monday 4/20****
-* ****Alex & Amy will be scaling back our work on this project this week until the agreement is signed****
+
+* Amy is OOO Monday 4/20
+* Alex & Amy will be scaling back our work on this project this week until the agreement is signed
 
 
 Thanks, all!
+
 Amy & Alex
 
 ## 3/18/20
@@ -173,26 +196,30 @@ In the meantime though, we’re happy to report on some positive progress over t
 
 
 **Completed**
+
 * Conducted and collected lessons learned from remote workshops with 6 SOs testing the “circles in circles” visualization model over the past few weeks 
 * Met with the CMS, MITRE, & Mathematica teams to align on goals of the upcoming workshop & to share what the 18F team has been working on (deck attached)
 * Met with Nick & Liz this morning to align on our plan moving forward in light of COVID-19 priority shifts
 
 **Upcoming**
+
 * Began planning our next round of workshops with SOs, but we’re temporarily holding off on scheduling them to give folks some breathing room for the next week or two.
 * In the meantime, we’re shifting focus towards developing a preliminary rubric for assessing project and overall MES health, to eventually inform the red-yellow-green color scale. 
 * We’re also digging into current training and education resources and materials for SOs, to ensure the materials we’re developing for SOs are designed with that context in mind. 
 
 **Needs from CMS**
+
 * Julie, Ed & Eugene: We’re operating under the assumption that the first collaborative workshop with the MITRE, Mathematica & CMS teams isn’t until May 5; with that in mind, we’re assuming planning for that is mostly on hold until the week of April 13 (~3 weeks before), but please correct us if that’s not right!
 * We’re also eager for clarity on whom at CMS we should consider the “product owner” on this overarching, cross-team, oversight improvement effort, so we can plan to work closely with them on workshop planning as the time comes. 
-
-Let us know who else we should include on these biweekly updates (would it make sense to include Mike from MITRE and Amy from Mathematica? And/or anyone else?)
+* Let us know who else we should include on these biweekly updates (would it make sense to include Mike from MITRE and Amy from Mathematica? And/or anyone else?)
 
 **Upcoming OOO time**
-Amy is OOO March 23
-Alex is moving to a compressed work schedule, and will be off on Fridays starting this week
+
+* Amy is OOO March 23
+* Alex is moving to a compressed work schedule, and will be off on Fridays starting this week
 
 Thank you and please take care of yourselves,
+
 Amy, Alex & Glenn
 
 
@@ -204,20 +231,23 @@ Hi team,
 It’s been a whirlwind couple weeks thus far, and we’re excited to be digging back in on this work in earnest! We wanted to get our engines started back up on sharing out a little biweekly update on where the project’s at and what’s coming next. This email can be a great way to keep a wider circle of less-involved-but-still-interested stakeholders in the loop on what’s going on, so if there are others you think we should include on future emails (other CMS leadership? representatives from MITRE/Mathematica/others?), definitely let us know! 
 
 **Completed**
+
 * Developed a charter to guide our engagement over the next ~8 months (feedback welcome!)
 * Began cataloging all of CMS’s existing outcomes/project health tracking efforts to identify gaps in key outcomes & health indicators as part of our baselining efforts
 * Delivered some very preliminary feedback on MITRE’s testing guidance draft, with the intention to give more once we’ve clarified how closely we should be working together on this
 
 **Upcoming**
+
 * Planning for a remote workshop on 2/27 with 4 State Officers to test out a potential framework for visualizing their states’ MES as part of our baselining efforts. We’ll iterate on this workshop and plan to involve more State Officers in March. 
 * Planning for a ½-day workshop on March 10 with CMS, MITRE, & Mathematica to map out how all our oversight improvement projects relate to each other and to CMS’s overarching goals (more details to come!)
 
 **Needs from CMS**
+
 * Please look through our engagement charter to make sure it reflects your understanding of the scope of our work together on this project.
 * We need your help identifying POCs for each of CMS’s existing outcomes/project health tracking efforts—pop into this doc and help us fill in the gaps!
 * We’re waiting on an updated state site visit schedule so we can strategize on which to plan to join for—please pass along whenever it’s ready!
-
-Let us know who else we should include on these biweekly updates :)
+* Let us know who else we should include on these biweekly updates :)
 
 Onward!
+
 Amy, Alex & Glenn
