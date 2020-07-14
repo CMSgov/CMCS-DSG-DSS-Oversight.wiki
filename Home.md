@@ -16,7 +16,7 @@ By June 2021, we know the health of 100% of State IT projects, and 75% are are o
 * 100% of new IAPDs have defined business outcomes for the requested investment
 * 75% of certifications demonstrate that outcomes are achieved identified as per APD 
 
-## Who We Are
+## Who we are
 [placeholder for names]
 
 ## Current work streams
