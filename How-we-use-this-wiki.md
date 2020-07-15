@@ -2,7 +2,7 @@
 This repo is intended to provide a central point of reference for all of the DSG Oversight projects and the teams working on them. The goal is to keep the teams up to date as to what is happening and share lessons learned along the way. 
 
 ## How it works
-To facilitate collaboration across organizations and encourage working in the open, **it is open and available to the public**. 
+To facilitate collaboration across organizations and encourage working in the open, **this repo and wiki are open and available to the public**. 
 
 With transparency and access in mind, we follow these practices:
 
