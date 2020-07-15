@@ -1,6 +1,6 @@
 ## DSG Oversight Efforts
 - [Wiki home](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki)
-- [How we use the wiki](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki)
+- [How we use the repo + wiki](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/How-we-use-this-wiki)
 
 ## Health Reporting
 ### About the framework
