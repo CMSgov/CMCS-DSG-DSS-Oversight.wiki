@@ -4,7 +4,7 @@ This repo is intended to provide a central point of reference for all of the DSG
 ## How it works
 To facilitate collaboration across organizations and encourage working in the open, **this repo and wiki are open and available to the public**. 
 
-With transparency and access in mind, we follow these practices:
+With transparency and access in security, we follow these practices:
 
 1. Summary-level information is usually enough to help team members from other organizations can easily stay up to date as efforts evolve. We link out to in-depth documentation stored in secure locations. Access to additional information and secure documents can be requested by teams working on CMS Oversight projects. 
 
