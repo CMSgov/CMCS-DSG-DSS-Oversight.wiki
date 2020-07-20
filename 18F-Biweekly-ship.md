@@ -1,3 +1,35 @@
+## 7/16/20
+
+Hi folks, 
+
+I hope you all were able to keep cool this weekend and enjoy some mid-summer sun ☀️⛱️🍦. 
+
+Over the last two weeks we’ve made exciting progress and received some great feedback on the active development/DDI rubric, and we welcomed Princess Ojiaku, an 18F Content Strategist, to our team. She’s helping us dive into the content governance work with Liz and Sam and we’re thrilled to have her onboard!
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/active_development_draft.png" width="75%" alt="A screenshot of a rubric outlining how to assess health of a project in active development with red, yellow, and green indicators">
+</p>
+
+**Completed**
+- Draft of [active development/DDI rubric](https://app.mural.co/t/gsa6/m/gsa6/1594610943327/1dc7798db11af16b47329588707420e5a46b8d73); shared with SO pilot partners
+- Began onboarding Princess and kicked off content governance work with Sam + Liz
+- Reviewed and provided comments on Options for Testing Guidance shared by Mathematica and state pilot criteria shared by MITRE
+- Tested the [procurement rubric](https://docs.google.com/document/d/1mxsxeWgVhKyN_wW2QQCFlXTOvtR_wNRzI2EJI5XoxIk/edit#) on an RFP for New York to generate questions for the state
+
+**Upcoming**
+Continuing to dive into content governance and planning for SO training 
+Identifying ways to integrate testing guidance into the DDI rubric 
+Continue testing DDI rubric and assisting SOs introducing the concept to states
+
+**Weekend reading**
+[Progressive Disclosure: Simplifying the Complexity](https://www.shopify.com/partners/blog/progressive-disclosure) - We expect this design pattern to be critical to minimize user overwhelm as we work to introduce many new concepts and process expectations to states & State Officers over the next few months. While the examples in the article focus more on UI patterns for digital tools/products, the core principles are just as applicable to introducing complex information and processes as well. 
+
+
+Thanks for letting us unpack this oversight iceberg with you!
+Alex, Amy, & Princess
+
+
+
 ## 7/2/20
 
 Hi folks, 
