@@ -17,15 +17,16 @@ Over the last two weeks we’ve made exciting progress and received some great f
 - Tested the [procurement rubric](https://docs.google.com/document/d/1mxsxeWgVhKyN_wW2QQCFlXTOvtR_wNRzI2EJI5XoxIk/edit#) on an RFP for New York to generate questions for the state
 
 **Upcoming**
-Continuing to dive into content governance and planning for SO training 
-Identifying ways to integrate testing guidance into the DDI rubric 
-Continue testing DDI rubric and assisting SOs introducing the concept to states
+- Continuing to dive into content governance and planning for SO training 
+- Identifying ways to integrate testing guidance into the DDI rubric 
+- Continue testing DDI rubric and assisting SOs introducing the concept to states
 
 **Weekend reading**
-[Progressive Disclosure: Simplifying the Complexity](https://www.shopify.com/partners/blog/progressive-disclosure) - We expect this design pattern to be critical to minimize user overwhelm as we work to introduce many new concepts and process expectations to states & State Officers over the next few months. While the examples in the article focus more on UI patterns for digital tools/products, the core principles are just as applicable to introducing complex information and processes as well. 
+- [Progressive Disclosure: Simplifying the Complexity](https://www.shopify.com/partners/blog/progressive-disclosure) - We expect this design pattern to be critical to minimize user overwhelm as we work to introduce many new concepts and process expectations to states & State Officers over the next few months. While the examples in the article focus more on UI patterns for digital tools/products, the core principles are just as applicable to introducing complex information and processes as well. 
 
 
 Thanks for letting us unpack this oversight iceberg with you!
+
 Alex, Amy, & Princess
 
 
