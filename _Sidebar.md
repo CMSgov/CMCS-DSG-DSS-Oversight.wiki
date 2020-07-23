@@ -3,13 +3,13 @@
 - [How we use the wiki](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/How-we-use-this-wiki)
 
 ## Health Reporting
+- [Biweekly project updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 ### About the framework
 
 - [Overall vision & goals](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/The-MES-health-framework)
 - [User needs & pain points](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/User-needs-&-pain-points)
 - [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
 - [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
-- [Biweekly project updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 
 
 ### Research & testing
