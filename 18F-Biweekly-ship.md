@@ -7,6 +7,11 @@ Over the last few weeks we worked with our pilot SOs to brainstorm ways to incor
 
 In addition to the health rubric, we have also been working with Liz and Sam to document and develop processes for content testing and governance. This work is just starting to be shared with the broader MES Oversight group, and will help CMS and its stakeholders have increased visibility into what is in flight and what is coming down the pipeline.  
 
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/example_content_process.png" width="75%" alt="A screenshot of a rubric outlining how to assess health of a project in active development with red, yellow, and green indicators">
+</p>
+
+
 ***Completed***
 - Developed a first draft of content governance process with Liz & Sam
 - Developed a (very rough!) first draft of the roadmap for our health framework efforts (rubric and visualization/tracker) with Nick & Liz
