@@ -1,3 +1,38 @@
+## 8/5/20
+Hi folks, 
+
+We hope you’re all safe, dry, and cool after the storms and summer heat has rolled through the last week. It’s a new month and we’re excited to share what we’ve been up to! 
+
+Over the last few weeks we worked with our pilot SOs to brainstorm ways to incorporate the [DDI rubric](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2) into their process and communications with their states. The SOs have decided to take slightly different approaches and we are excited to report back on what we learn from both! 
+
+In addition to the health rubric, we have also been working with Liz and Sam to document and develop processes for content testing and governance. This work is just starting to be shared with the broader MES Oversight group, and will help CMS and its stakeholders have increased visibility into what is in flight and what is coming down the pipeline.  
+
+***Completed***
+- Developed a first draft of content governance process with Liz & Sam
+- Developed a (very rough!) first draft of the roadmap for our health framework efforts (rubric and visualization/tracker) with Nick & Liz
+- Began outlining how health-focused questions may be introduced to a state with our pilot SO partners
+- Took a first pass at incorporating feedback from the testing guidance team into the health rubric 
+- Created CMS EUA accounts so we can access Sharepoint
+- Gathered and shared relevant training opportunities for State Officers
+
+**Upcoming**
+- Creating support materials to help pilot SOs introduce health-focused questions to their states
+- Creating support materials needed for future round of Health pilots with State Officers 
+- Capturing and sharing out our lessons learned from the last month of pilots
+- Iterating on the content governance documentation draft
+- Drafting content governance support pieces as needed (ex. style guide, content calendar, research framing guides)
+
+**Upcoming OOO time**
+- Amy will be OOO all of next week (Aug 10-15th)
+- Princess will be OOO part time Aug 11-13th
+
+**Weekend reading**
+[Lightweight Technology Governance](https://www.thoughtworks.com/insights/articles/lightweight-technology-governance): this is an incredibly relevant piece recently released from Thoughtworks, outlining core principles of effective, lightweight IT oversight in the modern age. Every principle had us shouting “yes!!” at the screen — would love to hear your reactions as well, and how you think this can and should shape the work of the MES Oversight team moving forward.
+
+Thanks,
+Alex, Amy, & Princess
+
+
 ## 7/20/20
 
 Hi folks, 
