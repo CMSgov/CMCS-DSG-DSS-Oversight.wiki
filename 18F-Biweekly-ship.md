@@ -32,6 +32,7 @@ In addition to the health rubric, we have also been working with Liz and Sam to 
 - Princess will be OOO part time Aug 11-13th
 
 **Weekend reading**
+
 [Lightweight Technology Governance](https://www.thoughtworks.com/insights/articles/lightweight-technology-governance): this is an incredibly relevant piece recently released from Thoughtworks, outlining core principles of effective, lightweight IT oversight in the modern age. Every principle had us shouting “yes!!” at the screen — would love to hear your reactions as well, and how you think this can and should shape the work of the MES Oversight team moving forward.
 
 Thanks,
