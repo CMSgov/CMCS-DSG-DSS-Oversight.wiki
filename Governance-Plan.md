@@ -50,8 +50,8 @@ _(state process to be outlined later)_
 5. Team can ask questions during bi-weekly or ad hoc MES office hours
 6. Train small group of State Officers to serve as SMEs and assist others going forward
 
+##
 ## Channels / Vehicles for Communication
-
 
 ### Internal / State Officers
 | **Channel name** | **Frequency** _(How often?)_ |
