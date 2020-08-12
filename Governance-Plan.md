@@ -16,7 +16,7 @@ Improve capabilities of State Officers (SOs) to approve, monitor, and certify st
 
 ##
 
-## Order of operations for content development &amp; roll-out to State Officers
+## Order of Operations for Content Development &amp; Roll-out to State Officers
 
 1. Work group(s) develops initial/draft material or concept
   - Blue and Green Teams – Provide feedback/direction on content
