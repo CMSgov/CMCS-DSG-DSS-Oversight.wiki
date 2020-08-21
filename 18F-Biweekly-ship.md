@@ -2,7 +2,7 @@
 
 Hi folks, 
 
-As we head into late summer we hope you are able to channel this bear and spend some time outside doing something rejuvenating.  
+As we head into late summer we hope you are able to channel this [bear](https://www.theatlantic.com/photo/2020/08/photos-of-the-week-flooded-buddha-tokyo-skytree-damp-moose/615517/#img16) and spend some time outside doing something rejuvenating.  
 
 Over the last few weeks, our main focus has been working with Liz and Sam to identify the right tools and refining proposed processes for managing content and communications across the MES Oversight work. We created a few lightweight prototypes in Airtable, spreadsheets, and Zenhub to see what felt best for the CMS team, and landed on starting with Zenhub to keep everything in one place. 
 
