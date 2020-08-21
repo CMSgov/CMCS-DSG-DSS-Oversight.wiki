@@ -1,3 +1,47 @@
+## 8/21/20
+
+Hi folks, 
+
+As we head into late summer we hope you are able to channel this bear and spend some time outside doing something rejuvenating.  
+
+Over the last few weeks, our main focus has been working with Liz and Sam to identify the right tools and refining proposed processes for managing content and communications across the MES Oversight work. We created a few lightweight prototypes in Airtable, spreadsheets, and Zenhub to see what felt best for the CMS team, and landed on starting with Zenhub to keep everything in one place. 
+
+Over the next few weeks, we will be working with Liz and Sam to create documentation and test the process before sharing it with the group. 
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/zenhub_prototype.png" width="75%" alt="A screenshot of a content pipeline Zenhub board prototype with assigned/in progress, editing, and testing/user feedback columns showing">
+</p>
+
+
+**Completed**
+* Published first version of the content governance process on Github
+* Worked with one of our pilot SOs to send questions and gather answers from their state to assess an in-flight project based on the DDI health rubric  
+* Collected feedback and insights from 18F engineers and team members with experience monitoring project and system health to inform the health framework
+* Met with Sam to support on MESC kickoff planning
+* Prototyped methods & tools for managing the content production pipeline and release calendar in collaboration with Liz & Sam, landing on using Zenhub to start (more details forthcoming!)
+* Began synthesizing the latest round of rubric feedback to inform the next iteration of the health framework and next round of pilots (summarized insights forthcoming!)
+* Met with MITRE and CMS to discuss agile-friendly approaches to the the Alaska certification pilot
+
+**Upcoming**
+* Creating support materials to help pilot SOs introduce health-focused questions to their states
+* Sharing our lessons-learned from testing the current iteration of the health rubric
+* Working with Nick & Liz to define our next steps on the health framework based on our research findings
+* Working with Liz & Sam to refine and test Zenhub processes for managing work and content to share with the broader MES Oversight team
+
+**Upcoming OOO time**
+* Alex will be out Aug 31-Sept 11
+* Princess will be out Sept 4
+
+**Weekend reading**
+* [Basecamp’s Guide to Internal Communication](https://basecamp.com/guides/how-we-communicate) - As the cross-team workgroup adjusts to working together as a new(ish?) group in a remote-only COVID setting, we’ve found at 18F that learning from organizations that do this well can be a great way to improve our own practices. Basecamp is a leader in the remote-first work space, and this guide makes an excellent case for maximizing asynchronous communication & collaboration.
+* [Lightweight Technology Governance](https://www.thoughtworks.com/insights/articles/lightweight-technology-governance) - We referenced this article in our cross-team meeting this week as a great reference for how to set up lightweight governance processes that support iterative ways of working. We highly recommend reading it and would love to discuss it further if folks are interested. 
+
+
+Thankful to be on this journey with you,
+
+Alex, Amy, & Princess
+
+
 ## 8/5/20
 Hi folks, 
 
