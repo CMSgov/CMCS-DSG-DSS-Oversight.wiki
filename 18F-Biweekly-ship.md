@@ -14,7 +14,7 @@ Over the next few weeks, we will be working with Liz and Sam to create documenta
 
 
 **Completed**
-* Published first version of the content governance process on Github
+* Published first version of [the content governance process](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Governance-Plan) on Github
 * Worked with one of our pilot SOs to send questions and gather answers from their state to assess an in-flight project based on the DDI health rubric  
 * Collected feedback and insights from 18F engineers and team members with experience monitoring project and system health to inform the health framework
 * Met with Sam to support on MESC kickoff planning
