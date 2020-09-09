@@ -28,7 +28,7 @@ As there is often a disconnect between the project’s reality and what states s
 We also heard that there is further refinement to do when it comes to balancing and incorporating upcoming CMS guidance and more specifically calling out program performance metrics. 
 
 
-### There is a need to build State Officer skills so they can confidently use the Rubric
+### There is a need to support State Officers after roll out so they can confidently use the Rubric
 
 SOs liked that the questions helped them to think of things that weren’t in the APD and helped them probe at places they may otherwise not think to ask about. However, this may mean that some SOs may need to build confidence in how to ask the state questions -- if SOs don’t fully understand why the questions are being asked, they may not be able to accurately monitor or report on healthrisk oversimplifying answers when using the rubric. To address this, SOs need training and upskilling to build their confidence in using the tool to assess project health.
 
@@ -39,7 +39,7 @@ SOs liked that the questions helped them to think of things that weren’t in th
 
 
 
-### How to capture the information
+### Future iterations should focus on how to capture the data gathered
 There were multiple levels of information capture that were needed/surfaced during this round of research. We also ran into some of the limitations of Mural as an unfamiliar tool. 
 * SOs needed to gauge where states were on each row, but didn’t automatically pick up that the push pins were movable. 
 * SOs weren’t sure if they should make the objective call on how an effort is going based off of the assessment or if there should be a score/guide. 
@@ -51,7 +51,7 @@ There were multiple levels of information capture that were needed/surfaced duri
 *“It can be part of the brief and can highlight certain info. All the info should live somewhere so it can be easily referenced”*
 
 
-### Framing and roll-out
+### The Rubric represents a large shift and framing will be important for both states and State Officers
 SOs recognized right away that many of these questions are not currently part of their regular conversations with states and wanted to be careful to not overwhelm or cause additional stress for their states. 
 
 Some SOs set up new meetings with their states to frame and gather the information while others found ways to incorporate it into their existing communications. Existing communications are largely focused on APD/procurement approvals. This framed the assessment in terms of “What do I need to know now to approve?” and “what are things that I can find out later?”
