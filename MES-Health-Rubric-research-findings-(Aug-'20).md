@@ -32,7 +32,7 @@ We also heard that there is further refinement to do when it comes to balancing 
 
 SOs liked that the questions helped them to think of things that weren’t in the APD and helped them probe at places they may otherwise not think to ask about. However, this may mean that some SOs may need to build confidence in how to ask the state questions -- if SOs don’t fully understand why the questions are being asked, they may not be able to accurately monitor or report on healthrisk oversimplifying answers when using the rubric. To address this, SOs need training and upskilling to build their confidence in using the tool to assess project health.
 
-*“There are some SOs who would look at this and say ‘I have a good relationship with state staff, I can get this info,' [but] that will be in the single digit minority. worried about bringing everyone up to the level where they feel comfortable asking’”*
+*“There are some SOs who would look at this and say ‘I have a good relationship with state staff, I can get this info,' ... I'm worried about bringing everyone up to the level where they feel comfortable asking’”*
 
 *”Modern software dev practices":  Need training. not sure what CMS views as best practices.”*
 
