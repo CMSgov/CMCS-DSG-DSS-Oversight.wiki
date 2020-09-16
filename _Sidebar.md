@@ -23,6 +23,6 @@
 - [placeholder]
 - [placeholder]
 
-## Comms / Engagement
+## Engagement
 - [[Engagement Workstream]]
 - [[Governance Plan]]
