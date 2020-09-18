@@ -12,8 +12,8 @@ With transparency and access in security, we follow these practices:
 
 3. When referencing tasks from our [ZenHub project board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false) we link them in the wiki to make them easier to find. 
 
-4. On the our [ZenHub project board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false) we utilize labels and to keep track of work streams. 
+4. On our [ZenHub project board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false) we utilize labels and to keep track of work streams. 
 
 5. Discussion of tasks and deliverables can happen in Cisco Teams and within the comments of issues themselves. 
 
-Anyone working on the DSG Oversight efforts can add/edit pages to the wiki and issues to the our [ZenHub project board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false). Each workstream is responsible for adding and maintaining their own documentation. 
+Anyone working on the DSG Oversight efforts can add/edit pages to the wiki and issues to our [ZenHub project board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false). Each workstream is responsible for adding and maintaining their own documentation. 
