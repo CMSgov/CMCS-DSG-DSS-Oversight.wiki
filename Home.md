@@ -26,4 +26,12 @@ By June 2021, we know the health of 100% of State IT projects, and 75% are are o
 
 ### [[Engagement Workstream]]
 
+## Current deliverables/what's in flight
+
+| **Content** | **Description** | **Contractor Lead** | **Last updated** |
+| --- | --- | --- | --- |
+| EVV guidance for state officers | Training and process document for compliance with EVV | MITRE | - |
+| Health Rubric/Health Tracker | Standard approach for SOs to continuously assess the health of states’ MESs | 18F | - |
+| Streamlined Modular Certification (SMC) CIB | CMS info bulletin that gives states a specific alternative to MEET and MECT | MITRE | - |
+| Testing Guidance (CIB) | --| -- | - |
 
