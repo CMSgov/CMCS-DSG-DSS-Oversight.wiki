@@ -1,8 +1,8 @@
 # Zenhub/Wiki rules of the road
 
 We use two primary tools to manage our work across the MES oversight working group: 
-* Zenhub (to track tasks)
-* Github Wiki (for centralizing overarching project documentation).
+* [Zenhub (to track tasks)](#Zenhub (task tracking))
+* [Github wiki (for centralizing overarching project documentation)](#Github wiki (project documentation))
 
 This guide spells out our “rules of the road” for using each tool. We keep the guide up to date as practices and team roles evolve over time.
 
