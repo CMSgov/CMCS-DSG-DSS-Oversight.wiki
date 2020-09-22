@@ -1,6 +1,6 @@
 ## DSG Oversight Efforts
 - [Wiki home](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki)
-- [How we use the wiki](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/How-we-use-this-wiki)
+- [Zenhub/Wiki rules of the road](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Zenhub-Wiki-rules-of-the-road)
 
 ## Health Reporting
 - [Biweekly project updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
