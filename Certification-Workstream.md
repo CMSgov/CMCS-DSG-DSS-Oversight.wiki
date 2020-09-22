@@ -1,0 +1,33 @@
+# Streamlining Modular Certification for Medicaid Enterprise Systems — CMS & MITRE
+
+##  About this engagement
+
+MITRE is working with CMS to streamline the certification approach and move toward Outcomes-Based Certification (OBC) for Medicaid Enterprise Systems (MES). More specifically, CMS and MITRE are working to streamline certification by phasing out the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET).
+
+Streamlining modular certification is designed to:
+
+* Advance incrementally toward defining the long-term OBC process, so that the future OBC guidance can reflect process improvements and other lessons learned from MECT/MEET and efforts to streamline certification;
+* Enhance collaboration between CMS and states in order to help states accomplish business goals for their Medicaid program and the expected outcomes of federally funded MES;
+* Leverage data to better inform and support CMS funding decisions; and
+* Reduce burden on states and CMS during the MES review and certification process, without compromising CMS’ responsibility to ensure those systems satisfy all statutory and regulatory requirements.
+
+As noted in previous guidance issued last year with Electronic Visit Verification (EVV) OBC, CMS has been working with states to test and refine proposed processes and tools on the way to defining and implementing a new OBC method. CMS views efforts to streamline certification as the next interim step in that learning process that will promote effective stewardship of federal funding well into the future.
+
+The current MITRE team consists of: 
+
+* Mike Oelrich
+* Nick McNeill
+* Johanna L Barraza-Cannon
+* Kyle Miller
+* Chris Peterson
+* Paul Kroft
+
+## What we're building
+
+### [[Streamlining Modular Certification for MES]]
+
+We are developing a streamlined certification approach for MES structured around the following three elements:
+
+* Conditions for Enhanced Funding – States should attest that the system complies with the conditions for enhanced funding outlined at 42 CFR 433.112 and that the system remains in compliance with Medicaid program standards, laws, regulations, and industry-best practices once it is in production.
+* Outcomes – These describe the measurable improvements to a state’s Medicaid program that should result from the delivery of a new module or enhancement to an existing system. Outcomes should support the priorities of the Medicaid program, be directly enabled by the state’s IT project, and be stated in the Advance Planning Document (APD). If a project has an already-approved APD that does not include applicable outcomes, CMS will work closely with the state to identify and validate outcomes for that project as part of the APD-Update (APD-U) process or during preparation for a review. CMS is encouraging states to develop outcomes that are measurable, achievable, and that reflect the short-term and long-term goals of the MES investment.
+* Metrics – These provide evidence that the outcomes are met on an ongoing basis. In accordance with 42 CFR §433.112(b)15, states are required to report on the system’s performance to CMS as a condition for receiving enhanced funding. Reporting of metrics enhances transparency and accountability of IT solutions in meeting regulatory requirements as well as the state’s program goals. State reporting also gives states and CMS early insight into program evaluation and opportunities for continuous improvement. 
