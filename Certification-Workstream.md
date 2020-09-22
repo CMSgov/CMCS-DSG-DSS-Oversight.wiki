@@ -24,7 +24,7 @@ The current MITRE team consists of:
 
 ## What we're building
 
-### [[Streamlining Modular Certification for MES]]
+### Streamlining Modular Certification for MES
 
 We are developing a streamlined certification approach for MES structured around the following three elements:
 
