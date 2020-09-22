@@ -87,9 +87,9 @@ This repo provides a central point of reference for MES Oversight projects. This
  
 * It can be helpful to add these to the Github wiki (not required):
   * Research process or findings
-  * Create the page, and add under to “Research & Testing” sidebar heading
-  * When sharing research processes or findings on the wiki, stick to hypotheses, methods, and synthesized/aggregated findings. No Personally 
-  Identifiable Information (PII) should be posted on Github.
+    * Create the page, and add under to “Research & Testing” sidebar heading
+    * When sharing research processes or findings on the wiki, stick to hypotheses, methods, and synthesized/aggregated findings. No 
+    Personally Identifiable Information (PII) should be posted on Github.
   * Links to ZenHub project board when referencing a task
 
 Anyone working on the MES Oversight efforts can add/edit pages to the wiki and issues to our ZenHub project board. Each workstream is responsible for adding and maintaining their own documentation.
