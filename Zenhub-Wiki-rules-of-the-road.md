@@ -46,7 +46,7 @@ The [CMCS-DSG-DSS-Oversight Board](https://app.zenhub.com/workspaces/cmcs-dsg-ds
 An issue is an individual task that usually captures 1-2 weeks of work. 
 
 * Each issue needs to have:
-  * Name of the task (phrased as an action/verb, e.g. “draft SMC Wiki page”)
+  * Name of the task (phrased as an action/verb, e.g. “draft the streamlining modular certification Wiki page”)
   * A definition of “done”
   * Who’s responsible (assignees)
   * Workstream labels (e.g., Comms/engagement, Certification, etc.)
