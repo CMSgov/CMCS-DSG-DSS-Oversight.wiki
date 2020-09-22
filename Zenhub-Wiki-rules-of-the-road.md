@@ -70,9 +70,9 @@ This repo provides a central point of reference for MES Oversight projects. This
 
 * Contractor Workstream Leads: 
   * Post, update, and manage:
-  * Wiki pages for each active project
-  * Maintain links to current versions of deliverables and their status
-  * Check in with CMS Leads weekly to report updates to Github Wiki
+    * Wiki pages for each active project
+    * Maintain links to current versions of deliverables and their status
+    * Check in with CMS Leads weekly to report updates to Github Wiki
 
 ### Usage guidelines
  
