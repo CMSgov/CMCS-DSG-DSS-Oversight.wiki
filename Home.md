@@ -33,5 +33,5 @@ By June 2021, we know the health of 100% of State IT projects, and 75% are are o
 | EVV guidance for state officers | Training and process document for compliance with EVV | MITRE | - |
 | Health Rubric/Health Tracker | Standard approach for SOs to continuously assess the health of states’ MESs | 18F | - |
 | Streamlining Modular Certification (SMC) CIB | CMS info bulletin that sunsets MECT and MEET | MITRE | - |
-| Testing Guidance (CIB) | MITRE | | --| -- | - |
+| Testing Guidance (CIB) | Lists a set of testing expectations and recommendations for the MES | MITRE | --| -- | - |
 
