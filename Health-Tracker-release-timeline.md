@@ -1,7 +1,7 @@
 **The Health Tracker roll-out will focus on two goals:**
 
-1. building awareness and promoting use of the Rubric, and
-2. building/supporting skill development SOs need to get the most out of the Health Tracker. 
+1. building awareness and promoting use of the Health Tracker, and
+2. building/supporting skill development SOs need to get the most out of the Tracker. 
 
 
 ***
