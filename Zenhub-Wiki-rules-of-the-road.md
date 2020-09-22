@@ -18,7 +18,7 @@ _CMS Workstream Leads:_
 
 _Partner Workstream Leads:_ 
 * 18F: Amy Ashida
-* MITRE: (?)
+* MITRE: Mike Oelrich/Nick McNeill
 * Mathematica: (?)
 
 ***
