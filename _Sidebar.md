@@ -23,8 +23,8 @@
 - [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline)
 
 ## Certification Refinement
-- [placeholder]
-- [placeholder]
+- [Certification Workstream(https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Certification-Workstream)]
+- [Streamlining Modular Certification for MES(https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Streamlining-Modular-Certification-for-MES)]
 
 ## Engagement
 - [[Engagement Workstream]]
