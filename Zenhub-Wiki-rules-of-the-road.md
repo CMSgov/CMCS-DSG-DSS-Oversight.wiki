@@ -78,7 +78,7 @@ This repo provides a central point of reference for MES Oversight projects. This
  
 * Each active project needs to have:
   * A high-level summary (“project briefs” from March can be a good place to pull from for this)
-  * Links to current versions of deliverables and their current status (e.g., “SMC CIB [link], revised 9/18/2020”)
+  * Links to current versions of deliverables and their current status (e.g., “CIB [link], revised 9/18/2020”)
     * Deliverables that are suitable for public consumption can be posted directly on the wiki, and a link to the correct wiki page can be 
   added to that project’s summary page.
     * Deliverables that are private or in development can be posted in a secure location (e.g. Sharepoint; Google Drive) and linked on the 
