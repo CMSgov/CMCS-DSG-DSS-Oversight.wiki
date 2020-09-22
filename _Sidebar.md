@@ -24,7 +24,6 @@
 
 ## Certification Refinement
 - [Certification Workstream](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Certification-Workstream)
-- [Streamlining Modular Certification for MES](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Streamlining-Modular-Certification-for-MES)
 
 ## Engagement
 - [[Engagement Workstream]]
