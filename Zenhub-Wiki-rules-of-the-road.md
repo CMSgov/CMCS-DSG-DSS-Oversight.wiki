@@ -16,7 +16,7 @@ _CMS Workstream Leads:_
 * Health workstream: Nick Aretakis
 * Certification workstream: Eugene Gabriyelov
 
-_Contractor Workstream Leads:_ 
+_Partner Workstream Leads:_ 
 * 18F: Amy Ashida
 * MITRE: (?)
 * Mathematica: (?)
@@ -31,13 +31,13 @@ The [CMCS-DSG-DSS-Oversight Board](https://app.zenhub.com/workspaces/cmcs-dsg-ds
 
 * CMS Engagement Team:
   * Review Zenhub board content on a weekly basis
-  * Check in with contractor leads during weekly meetings to ensure Zenhub board is current
+  * Check in with partner leads during weekly meetings to ensure Zenhub board is current
 
 * CMS MES Oversight Workstream Leads: 
-  * Help contractor teams post and manage Issues
-  * Review the task tracking board with contractors on a weekly basis
+  * Help partner teams post and manage Issues
+  * Review the task tracking board with partners on a weekly basis
 
-* Contractor Workstream Leads: 
+* Partner Workstream Leads: 
   * Post, update, and manage Issues as they move toward completion
   * Check in with CMS Leads weekly to report progress and plan future work
 
@@ -66,9 +66,9 @@ This repo provides a central point of reference for MES Oversight projects. This
 ### Roles and responsibilities 
 * CMS Engagement Team & CMS MES Oversight Workstream Leads:
   * Review Github Wiki content as necessary
-  * Check in with contractor leads during weekly meetings to ensure Github Wiki is current
+  * Check in with partner leads during weekly meetings to ensure Github Wiki is current
 
-* Contractor Workstream Leads: 
+* Partner Workstream Leads: 
   * Post, update, and manage:
     * Wiki pages for each active project
     * Maintain links to current versions of deliverables and their status
