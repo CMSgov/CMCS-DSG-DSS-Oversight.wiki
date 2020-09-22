@@ -11,6 +11,7 @@
 - [User needs & pain points](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/User-needs-&-pain-points)
 - [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
 - [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
+
 ### Research & testing
 
 - [MES Health Tracker research findings (Apr '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Research-and-Prototyping-Findings#round-1-testing-mes-health-tracker-v1-march--april-2020)
@@ -18,6 +19,8 @@
 - [MES Health Rubric research findings (Jun '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Jun-'20))
 - [MES Health Rubric research findings (Aug '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Aug-'20))
 
+### Roll-out planning
+- [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline)
 
 ## Certification Refinement
 - [placeholder]
