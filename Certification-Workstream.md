@@ -34,3 +34,7 @@ We are developing a streamlined certification approach for MES structured around
 * Metrics – These provide evidence that the outcomes are met on an ongoing basis. In accordance with 42 CFR §433.112(b)15, states are required to report on the system’s performance to CMS as a condition for receiving enhanced funding. Reporting of metrics enhances transparency and accountability of IT solutions in meeting regulatory requirements as well as the state’s program goals. State reporting also gives states and CMS early insight into program evaluation and opportunities for continuous improvement. 
 
 In-progress documentation related to streamlining certification can be found [here](https://partners.mitre.org/sites/AMITExternal/MITRE%2018F%20and%20MPR%20Collab/Forms/AllItems.aspx?RootFolder=%2Fsites%2FAMITExternal%2FMITRE%2018F%20and%20MPR%20Collab%2FStreamlined%20Modular%20Certification%20Package%20Materials&FolderCTID=0x012000CF61D7475E25F046B2ACE76397B4D5D1&View=%7B59517B94%2D94DC%2D49ED%2DBF75%2D84D45601521B%7D).
+
+### Outcomes-based Planning
+
+Insert high-level text.
