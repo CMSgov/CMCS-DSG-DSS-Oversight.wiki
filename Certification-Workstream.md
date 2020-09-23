@@ -37,4 +37,6 @@ In-progress documentation related to streamlining certification can be found [he
 
 ### Outcomes-based Planning
 
-Will incorporate text from Outcomes-based Planning documentation.
+The Health FFRDC and CMS have been embarking on a new process to guide states to plan and align Medicaid-funded information technology (IT) project planning and funding requests with their organization’s goals and desired business outcomes. The move to an outcomes-based planning process will result in increased transparency, more stakeholder involvement, measurable outcomes, and increased accountability for results.
+
+In-progress documentation related to Outcomes-based Planning can be found [here](https://partners.mitre.org/sites/AMITExternal/MITRE%2018F%20and%20MPR%20Collab/Forms/AllItems.aspx?RootFolder=%2Fsites%2FAMITExternal%2FMITRE%2018F%20and%20MPR%20Collab%2FOutcomes%2Dbased%20Planning&FolderCTID=0x012000CF61D7475E25F046B2ACE76397B4D5D1&View=%7B59517B94%2D94DC%2D49ED%2DBF75%2D84D45601521B%7D).
