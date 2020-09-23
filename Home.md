@@ -20,11 +20,12 @@ By June 2021, we know the health of 100% of State IT projects, and 75% are are o
 
 ## Current work streams
 
+### [[Engagement Workstream]]
+
 ### [[Health Workstream]]
 
 ### [[Certification Workstream]]
 
-### [[Engagement Workstream]]
 
 ## Current deliverables/what's in flight
 
