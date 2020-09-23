@@ -6,6 +6,8 @@ The Division of State Systems is actively working to streamline and improve over
 Technology and information are enabling forces for the effective operation and integrity of Medicaid and CHIP, empowering excellent service delivery by CMCS to states, data-informed federal program operation and oversight, supportive partnerships with providers and most importantly, nurturing the health and stability of people served by the program.
 
 ## Our OKRs
+[MES Oversight Objective and Key Results Mural](https://app.mural.co/t/cmsmural6360/m/eapd7913/1589215660351/71d07a130e7c5ae2dc7cc5a1aa6cd26d0b65dbd2)
+
 **Our objective:**
 
 By June 2021, we know the health of 100% of State IT projects, and 75% are are on track to achieve outcomes.
