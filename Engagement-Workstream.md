@@ -13,3 +13,7 @@ Improve capabilities of SOs to approve, monitor, and certify state IT investment
 * x% of state officers can explain how the oversight model is changing and why (Change Management)
 * x% of information from Health and Certification workstreams has been tested with states / SOs before publishing
 * States are aware of what's expected of them to comply with new oversight practices (& have a venue for providing feedback?)
+
+## CMS Engagement Team:
+* Liz LeBreton
+* Sam Schaffzin
