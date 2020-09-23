@@ -37,4 +37,4 @@ In-progress documentation related to streamlining certification can be found [he
 
 ### Outcomes-based Planning
 
-Insert high-level text.
+Will incorporate text from Outcomes-based Planning documentation.
