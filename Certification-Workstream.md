@@ -2,7 +2,7 @@
 
 ##  About this engagement
 
-MITRE is working with CMS to streamline the certification approach and move toward Outcomes-Based Certification (OBC) for Medicaid Enterprise Systems (MES). More specifically, CMS and MITRE are working to streamline certification by phasing out the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET).
+FFRDC is working with CMS to streamline the certification approach and move toward Outcomes-Based Certification (OBC) for Medicaid Enterprise Systems (MES). More specifically, CMS and MITRE are working to streamline certification by phasing out the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET).
 
 Streamlining modular certification is designed to:
 
@@ -21,6 +21,7 @@ The current MITRE team consists of:
 * Kyle Miller
 * Chris Peterson
 * Paul Kroft
+* Sarah Miller
 
 ## What we're building
 
