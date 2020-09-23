@@ -13,7 +13,7 @@ Streamlining modular certification is designed to:
 
 As noted in previous guidance issued last year with Electronic Visit Verification (EVV) OBC, CMS has been working with states to test and refine proposed processes and tools on the way to defining and implementing a new OBC method. CMS views efforts to streamline certification as the next interim step in that learning process that will promote effective stewardship of federal funding well into the future.
 
-The current MITRE team consists of: 
+The current FFRDC team consists of: 
 
 * Mike Oelrich
 * Nick McNeill
