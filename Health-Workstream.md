@@ -15,6 +15,7 @@ This is a continuation of the partnership between 18F and CMS started in 2016.
 The current 18F team consists of: 
 * Alex Pandel
 * Amy Ashida
+* Princess Ojiaku
 * Glenn Grieves
 * Elizabeth Ayer
 
