@@ -17,6 +17,7 @@ The current Health FFRDC team consists of:
 
 * Mike Oelrich
 * Nick McNeill
+* Cheryl Powell
 * Johanna L Barraza-Cannon
 * Kyle Miller
 * Chris Peterson
