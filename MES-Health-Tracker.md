@@ -12,7 +12,7 @@ We are developing a standard approach to continuously assess and visualize the h
 
 ## Framing
 - [Overall vision and goals](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/The-MES-health-framework)
-- [User needs & pain points](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/User-needs-&-pain-points)
+- [User needs and pain points](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/User-needs-&-pain-points)
 - [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
 - [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
 
@@ -20,6 +20,7 @@ We are developing a standard approach to continuously assess and visualize the h
 - [Biweekly project updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 
 ## Latest Deliverables
+- [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline), revised 9/21/2020
 
 ## Research and Testing
 
