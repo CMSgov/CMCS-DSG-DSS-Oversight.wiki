@@ -2,7 +2,7 @@
 
 ##  About this engagement
 
-FFRDC is working with CMS to streamline the certification approach and move toward Outcomes-Based Certification (OBC) for Medicaid Enterprise Systems (MES). More specifically, CMS and MITRE are working to streamline certification by phasing out the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET).
+Health FFRDC is working with CMS to streamline the certification approach and move toward Outcomes-Based Certification (OBC) for Medicaid Enterprise Systems (MES). More specifically, CMS and MITRE are working to streamline certification by phasing out the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET).
 
 Streamlining modular certification is designed to:
 
@@ -13,7 +13,7 @@ Streamlining modular certification is designed to:
 
 As noted in previous guidance issued last year with Electronic Visit Verification (EVV) OBC, CMS has been working with states to test and refine proposed processes and tools on the way to defining and implementing a new OBC method. CMS views efforts to streamline certification as the next interim step in that learning process that will promote effective stewardship of federal funding well into the future.
 
-The current FFRDC team consists of: 
+The current Health FFRDC team consists of: 
 
 * Mike Oelrich
 * Nick McNeill
