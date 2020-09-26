@@ -1,3 +1,75 @@
+## 9/25/20
+
+Hi folks, 
+
+We’re thrilled to be on track to share the first iteration of our Health work with the broader State Officer team at next week’s All Teams meeting! We've been working with Nick, Liz, Carenza & Dion to hone our framing and messaging and are excited to start hearing feedback from the rest of the SO team!
+
+**Completed**
+* We decided with Nick & Liz to convert the “health rubric” from [a Mural board](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2) into [an Airtable form](https://airtable.com/shrsMy2dpZDPbWTXW) to make it easier to input and view data at scale.
+* As such, we decided to rename it the Health _Tracker_ (from here on out, the “rubric” will only refer to the Mural board as a reference resource, not the actual tool SOs will use day to day).
+* We aligned w/ Nick & Liz on [a plan for releasing the Health Tracker](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline) over the coming weeks
+* We shared a first draft of the one-pager describing the Health Tracker with Nick & Liz that we’ll publish to the SO Sharepoint wiki next week
+* We helped Liz define some “[rules of the road](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Zenhub-Wiki-rules-of-the-road)” to help the cross-team group use Zenhub & Github more effectively to keep our many workstreams in sync
+* We shared an updated charter for the service design work, incorporating Ed’s perspective
+
+**Upcoming**
+* Continuing to collaborate with Nick, Liz, & our SO pilot partners on framing & materials for the Health Tracker roll-out
+* Iterating on the [dashboard views of the Health Tracker](https://airtable.com/shr3LTj12W5HEY9WY/tbloFGnWb4knidXzb) where SOs (and DSG leadership) can view the health information they’ve captured about their states’ MES
+* Working on adding a 4th team member with expertise in software engineering and education to support training efforts for the State Officer team (stay tuned for an intro soon!)
+
+**Needs from CMS**
+* Feedback on our service design charter
+* Help scheduling one service design workshop per month for Oct-Dec (is Barb the right person to help with this?)
+
+**Upcoming OOO time**
+* Alex OOO Oct 2-5
+* Princess OOO Oct 12-16
+
+**Weekend reading**
+* [USER Metrics: A framework for measuring enterprise user experience](https://medium.com/vmwaredesign/user-metrics-fd8e56914321): as part of our upcoming Health Tracker roll out, we're planning to buse elements of this framework to understand how State Officers experience the Health Tracker. We figure these may be useful as you roll out other tools and guidance as well!
+
+Take care,
+
+Alex, Princess, & Amy 
+
+## 9/9/20
+
+Hi folks, 
+
+We hope you all had a restful holiday weekend. Our team is getting back into the swing of things and excited to share what we’ve been up to!
+
+Over the last few weeks we worked with Liz and Sam on documenting a process for managing content and work in Zenhub, [synthesized our latest round of Health Rubric research into next steps](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Aug-'20)) with Nick, and started planning to roll out the first Health deliverables to the broader State Officer group. We also did some reflecting with CMS on how the engagement has gone so far and how we may shift moving forward. Thanks to everyone involved for your time and great conversation! We’re excited to continue this journey with you. 
+
+**Completed**
+
+* Drafted and shared [Zenhub process 🔒](https://docs.google.com/document/d/17FQWcR4YV6B-XAwsH2eZTBLP3-klr21chktyg5-S-As/edit) for internal trial and feedback
+* Synthesized our latest Health Rubric research into [findings and next steps](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Aug-'20))
+* Conducted team retros and outlined plans for the next few months
+* Drafted workflows for operationalizing the Health Rubric and defined roll out metrics
+
+
+**Upcoming**
+
+* Preparing for initial Health Rubric roll out
+* Tweaking and supporting roll out of new Zenhub processes
+
+
+**Upcoming OOO time**
+
+* Amy is OOO Sept 16-18
+
+
+**Weekend reading**
+
+As we look toward supporting SOs so they can confidently use the Health Rubric we have been looking at best practices from both academic and industry spaces.
+* [How We Teach Digital Skills at PwC](https://hbr.org/2018/10/how-we-teach-digital-skills-at-pwc) - This article is a quick read about how PwC builds developing and keeping up digital skills into their culture. 
+* [Digital Transformation Is About Talent, Not Technology](https://hbr.org/2020/05/digital-transformation-is-about-talent-not-technology?referral=03759&cm_vc=rr_item_page.bottom) - This article is a great reminder to focus on people first, develop soft skills, and nurture curiosity.  
+
+
+Looking forward to continued collaboration,
+
+Princess, Amy, & Alex
+
 ## 8/21/20
 
 Hi folks, 
