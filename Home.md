@@ -1,4 +1,4 @@
-# Welcome to the CMCS-DSG-DSS-Oversight wiki!
+# Welcome to the CMCS-DSG-DSS-Oversight Wiki!
 
 The Division of State Systems is actively working to streamline and improve oversight of the federally funded, state administered, Medicaid IT projects. To that end, this wiki identifies the who, what, and how of our work.
 
