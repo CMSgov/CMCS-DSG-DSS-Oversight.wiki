@@ -7,6 +7,7 @@ We are developing a standard approach to continuously assess and visualize the h
 * Alex Pandel
 * Amy Ashida
 * Princess Ojiaku
+* Matt Jadud
 * Glenn Grieves
 * Elizabeth Ayer
 
