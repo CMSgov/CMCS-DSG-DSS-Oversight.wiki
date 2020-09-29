@@ -15,7 +15,6 @@
 * Review wiki page content w/ Nick & Liz ([#147](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/issues/147))
 * Work with SO pilot partners to review wiki page (at 9/23 working session; [#147](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/issues/147))
 * Schedule time w/ Team Leads for week of Oct 5
-
 * Finalize form tool decision for the pilot ([#146](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/issues/146))
 * Get wiki content ready for publication
 
@@ -29,7 +28,12 @@
 * Nick, SO pilot partners + 18F walk through tool itself at Office Hours (10/6)
 * Make time for follow-up in individual team meetings for next week
 * Build out survey for indicator confidence metrics
+
+
+**October 13-16, 2020**
+* SO Team Leads answer Qs and solicit volunteers for 1 SME from each of their teams during individual team meetings this week to form initial learning cohort(s)
 * Build out survey for experience metrics
+
 
 **October 19-November 30, 2020:**
 * Kick off first learning cohort(s)
