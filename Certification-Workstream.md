@@ -1,4 +1,4 @@
-# Streamlining Modular Certification for Medicaid Enterprise Systems — CMS & MITRE
+# Streamlining modular certification for Medicaid Enterprise Systems — CMS & MITRE
 
 # Our OKRs
 
