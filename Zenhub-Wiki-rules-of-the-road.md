@@ -25,7 +25,7 @@ _Partner Workstream Leads:_
 
 ## Zenhub (task tracking)
 
-The [CMCS-DSG-DSS-Oversight Board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false) is where CMS and contract partner organizations can track, manage, and assign issues across each of the three MES oversight workstreams.
+The [CMCS-DSG-DSS-Oversight Board](https://app.zenhub.com/workspaces/cmcs-dsg-dss-oversight-5f1915977f0e450022da42dc/board?epics:settings=noEpics&filterLogic=any&repos=269427572&showEstimates=false&showMilestones=false&showEpics=false&showReleases=false&showDependencies=false) is where CMS and contract partner organizations can track, manage, and assign issues across each of the three MES oversight workstreams.
 
 ### Roles and responsibilities 
 
