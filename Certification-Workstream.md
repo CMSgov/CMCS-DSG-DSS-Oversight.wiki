@@ -1,5 +1,18 @@
 # Streamlining Modular Certification for Medicaid Enterprise Systems — CMS & MITRE
 
+# Our OKRs
+
+## Objective: 
+Certification refinement reduces burden for states and demonstrates Medicaid program outcomes are achieved
+
+## Key Results:
+
+* 100% of certifications use streamlining certification materials until OBC is ready
+* Write policy paper and CIB on streamlining certification resulting from ongoing stakeholder engagement
+* Define and test (conduct experiments) and iterate OBC thinking based on learnings from five ongoing state engagements
+* Measure benefit of streamlining certification on state Medicaid program outcomes
+* States provide agreed upon data to State Officers under the Reporting condition regarding their states' respective investments to inform appropriate oversight
+
 ##  About this engagement
 
 Health FFRDC is working with CMS to streamline the certification approach and move toward Outcomes-Based Certification (OBC) for Medicaid Enterprise Systems (MES). More specifically, CMS and MITRE are working to streamline certification by phasing out the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET).
