@@ -17,21 +17,22 @@ We are developing a standard approach to continuously assess and visualize the h
 - [MES Health Tracker hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-tracker)
 - [MES Health Rubric hypotheses](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Product-hypothesis#hypotheses-about-the-mes-health-rubric)
 
-## Progress Updates
+## Progress updates
 - [Biweekly project updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship)
 
-## Latest Deliverables
+## Latest deliverables
 - [Active Development Health Rubric Mural](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2), revised 9/28/2020
 - [Health Tracker submission form](https://airtable.com/shrsMy2dpZDPbWTXW), revised 9/28/2020
 - [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline), revised 9/21/2020
 
-## Research and Testing
+## Research and testing
 
 - [MES Health Tracker research findings (Apr '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Research-and-Prototyping-Findings#round-1-testing-mes-health-tracker-v1-march--april-2020)
 - [MES Health Rubric research plan (Jun '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-testing-plan)
 - [MES Health Rubric research findings (Jun '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Jun-'20))
 - [MES Health Rubric research findings (Aug '20)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Aug-'20))
 
-### Roll-out Planning
+### Roll-out planning
 - [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline)
 - [Feature requests](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Tracker-Feature-Requests)
+- [Training](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-upskilling)
