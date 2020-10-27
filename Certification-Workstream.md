@@ -58,5 +58,5 @@ In-progress documentation related to Outcomes-based Planning can be seen below:
 
 * [Overview Pilot Process Pitch Deck](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/OBP%20Pilot%20Overview%20for%20VA%20as%20of%2010.12.20.pptx?d=w21d9613db36c4ddb9a9a3b8ef9d2519c&csf=1)
 * [Facilitator Guide](https://partners.mitre.org/sites/AMITExternal/_layouts/15/WopiFrame.aspx?sourcedoc=%7B6EFFF1D0-B276-46CE-BF28-3C501E779D80%7D&file=Document%202_Facilitator%27s%20Guide%20MES.docx&action=default&CT=1601659584023&OR=DocLibClassicUI)
-* [Checklist to launch Outcomes-Based Pilot (OBP)] (https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/OBP%20launch%20checklist%2020201020.docx?d=w2798ada84005441f884eca80c6b699d9)
+* [Checklist to launch Outcomes-Based Pilot (OBP)](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/OBP%20launch%20checklist%2020201020.docx?d=w2798ada84005441f884eca80c6b699d9)
 * [All other MES templates](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/FINAL%20OBP%20Templates%20for%20MES?csf=1)
