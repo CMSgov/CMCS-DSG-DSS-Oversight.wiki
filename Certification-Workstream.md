@@ -56,7 +56,6 @@ The Health FFRDC and CMS have been embarking on a new process to guide states to
 
 In-progress documentation related to Outcomes-based Planning can be seen below: 
 
-* [Overview Pilot Process Pitch Deck](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/OBP%20Pilot%20Overview_09.20.20.pptx?d=w2fd4c8588a014410ac8a320ad6a3ec9b&csf=1)
+* [Overview Pilot Process Pitch Deck](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/OBP%20Pilot%20Overview%20for%20VA%20as%20of%2010.12.20.pptx?d=w21d9613db36c4ddb9a9a3b8ef9d2519c&csf=1)
 * [Facilitator Guide](https://partners.mitre.org/sites/AMITExternal/_layouts/15/WopiFrame.aspx?sourcedoc=%7B6EFFF1D0-B276-46CE-BF28-3C501E779D80%7D&file=Document%202_Facilitator%27s%20Guide%20MES.docx&action=default&CT=1601659584023&OR=DocLibClassicUI)
 * [All other MES templates](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/FINAL%20OBP%20Templates%20for%20MES?csf=1)
-* [All other IE templates](https://partners.mitre.org/sites/AMITExternal/AI/Outcomes-based%20State%20Planning/IE%20Outcomes-Based%20Planning%20Toolkit%20-%20For%20Johanna?csf=1)
