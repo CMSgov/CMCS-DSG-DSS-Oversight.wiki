@@ -36,7 +36,6 @@ The current Health FFRDC team consists of:
 * Kyle Miller
 * Paul Kroft
 * Ashley Gray
-* Sarah Miller
 
 ## What we're building
 
