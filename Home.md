@@ -39,3 +39,5 @@ By June 2021, we know the health of 100% of State IT projects, and 75% are are o
 | Testing Guidance (CIB) | Lists a set of testing expectations and recommendations for the MES | MITRE | --| -- | - |
 | [MES Weekly Certification Status Overview](https://partners.mitre.org/sites/AMITExternal/MITRE%2018F%20and%20MPR%20Collab/Forms/AllItems.aspx?RootFolder=%2Fsites%2FAMITExternal%2FMITRE%2018F%20and%20MPR%20Collab%2FCertification%2FMES%20Weekly%20Certification%20Status%20Overview&FolderCTID=0x012000CF61D7475E25F046B2ACE76397B4D5D1&View=%7B59517B94%2D94DC%2D49ED%2DBF75%2D84D45601521B%7D) | This is a weekly document that lists all ongoing MMIS, E&E, and EVV reviews/certifications  | MITRE | --| -- | - |
 | Testing Pilot with Vendors | Tabletop mapping exercise of E&E scenarios | Mathematica| --| -- | - |
+| MES Oversight Service Design | Development of overarching principles, documentation of future state and roadmap | Cross-org| 11/30/20| -- | - |
+
