@@ -19,7 +19,7 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 # Timeline
 
 | Week           | Planned Activities |
-|----------------|----------------|
+| --- | --- |
 |  Week of Nov 2    |   <ul><li> Defining research + workshopping strategy </li><li> Gathering existing artifacts </li></ul>|
 |  Week of Nov 9    |   <ul><li> Design principles workshop + initial pass at design principles </li></ul>|
 |  Week of Nov 16    |   <ul><li> Iterate + collect feedback on design principles, test for unintended consequences</li><li>Review artifacts + schedule interviews</li></ul>|
