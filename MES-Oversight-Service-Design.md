@@ -34,4 +34,5 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 |  Week of Jan 11    |   <ul><li> Jan 14 Roadmapping workshop. Workshop goal: Prioritize and order potential experiments  </li> </ul>|
 |  Week of Jan 18    |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized efforts </li></ul>|
 |  Week of Jan 25   |   <ul><li> Review deliverables from above and discuss staffing of prioritized efforts# </li></ul>|
+| <img width="250"> | &nbsp; | 
 
