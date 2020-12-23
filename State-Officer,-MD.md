@@ -24,7 +24,7 @@ Transformation does not come from a single training, or from a few members of an
 The SOMD materials were developed with these values in mind, and structured in a way that supports both individual learning, group discussions, and pair discussions. 18F does not view the materials as a training that is done once, but a collection of reference materials that State Officers can pick up as needed when they encounter scenarios in their work with states. 
 
 ## Resources + Process documentation
-* [Components of a Learning Cohort](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Components-of-Learning-Cohorts) 
+* [Components of Learning Cohorts](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Components-of-Learning-Cohorts) 
 * [State Officer, MD site](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/)
 * [Health Tracker](https://airtable.com/shrsMy2dpZDPbWTXW) 
 * [Health Rubric](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/rubric/) 
