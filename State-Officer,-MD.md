@@ -15,10 +15,10 @@ In preparation for reflecting together, this document contains 18F’s recommend
 Because the role of a State Officer is changing, we believe investing in a learning culture is essential to successfully shift to an outcomes-oriented and collaborative oversight model.
 
 Transformation does not come from a single training, or from a few members of an organization engaging in training independent of everyone else. Change comes from ongoing learning, conversation, and incremental process improvement informed by that learning over time, consistently supported by leadership and champions within the community. As a result, the MES Team and 18F discussed the following values to shape how we support State Officer learning: 
-1.** Dedicated time** to dive deep into learning is a part of the State Officer job and work week.
+1.**Dedicated time** to dive deep into learning is a part of the State Officer job and work week.
 1. **Discussion and sharing of personal experiences** helps us learn new principles.
 1. **Small communities** (6-8 people max) are best for supporting learners and encouraging mutual accountability as they engage in learning and transformation. 
-1. **Individual preparation and reflection **enhances group discussions and knowledge exchange.
+1. **Individual preparation and reflection** enhances group discussions and knowledge exchange.
 1. **Learning and developing are a continuous process.** It takes time and community support to develop new ways of working and thinking.
 
 The SOMD materials were developed with these values in mind, and structured in a way that supports both individual learning, group discussions, and pair discussions. 18F does not view the materials as a training that is done once, but a collection of reference materials that State Officers can pick up as needed when they encounter scenarios in their work with states. 
