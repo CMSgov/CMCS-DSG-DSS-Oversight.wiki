@@ -27,12 +27,13 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 |  Week of Nov 23    |   <ul><li> Prep for theme distillation of existing artifacts </li><li> Share draft design principles w/ larger group</li></ul>|
 |  Week of Nov 30    |   <ul><li> Distill themes of existing artifacts + check alignment with design principles  </li><li> Collect/incorporate feedback on design principles</li><li> Prep for Dec 9 pre-workshop </li></ul>|
 |  Week of Dec 7    |   <ul><li> Dec 9 workshop to finalize principles and start individual future states</li><li> Prep for Dec 16 workshop (do some pre-analysis of individual future states to help inform how we facilitate synthesizing into one?)</li></ul>|
-|  Week of Dec 14    |   <ul><li> Dec 16 workshop to share and combine future state maps. Workshop goals: map our shared ideal future of MES oversight, and identify knowledge gaps to fill before roadmapping our path to that future </li></ul>|
-|  Week of Dec 21    |   <ul><li> Mostly holiday - clean up combined map </li><li> First draft of current state map </li></ul>|
-|  Week of Dec 28    |   <ul><li> Mostly holiday - clean up combined map + start prep for Jan 14 roadmapping workshop</li><li> Compare current and future map - identify possible steps from A to B</li><li> Schedule research with other groups (ex. Policy or FMG) </li></ul>|
-|  Week of Jan 4    |   <ul><li> Conduct sessions with external groups re moving from current to future state  </li><li> First pass on scoping experiments </li></ul>|
-|  Week of Jan 11    |   <ul><li> Jan 14 Roadmapping workshop. Workshop goal: Prioritize and order potential experiments  </li> </ul>|
-|  Week of Jan 18    |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized efforts </li></ul>|
-|  Week of Jan 25   |   <ul><li> Review deliverables from above and discuss staffing of prioritized efforts# </li></ul>|
+|  Week of Dec 14    |   <ul><li> Dec 16 workshop to share and combine future state blueprints. Workshop goals: blueprint out our shared ideal future of MES oversight, and identify knowledge gaps to fill before roadmapping our path to that future </li></ul>|
+|  Week of Dec 21 (mostly holiday)    |   <ul><li> Clean up combined blueprint </li><li> Plan for/begin scheduling conversations with other stakeholders</li></ul>|
+|  Week of Dec 28 (mostly holiday)    |   <ul><li> Finish cleaning up combined blueprint</li><li>Prep for/finish scheduling convos with other stakeholders</li><li>Start prep for Jan 14 roadmapping workshop</li></ul>|
+|  Week of Jan 4    |   <ul><li> Review cleaned up blueprint w/ core team </li><li> Interview external stakeholders about future state </li><li> Prep for next week’s workshops </li></ul>|
+|  Week of Jan 11    |   <ul><li> Jan 11: synthesizing stakeholder feedback w/ core team </li><li> Jan 14: core team workshop — map current efforts to future state; identify gaps; & take first pass at scoping experiments </li><li> Prep for next week’s roadmapping workshop</li> </ul>|
+|  Week of Jan 18    |   <ul><li> Roadmapping workshop (exact date TBD). Workshop goal: Prioritize and order potential experiments  </li> </ul>|
+|  Week of Jan 25    |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized efforts </li></ul>|
+|  Week of Feb 1   |   <ul><li> Review deliverables from above and discuss staffing of prioritized efforts </li></ul>|
 | <img width="250"> | &nbsp; | 
 
