@@ -112,8 +112,8 @@ After each group conversation the facilitators set aside 30 minutes to debrief o
 The initial learning cohort did not emphasize the delivery of products from the learning, and does not have clear, measurable behaviors for assessment. This is a conversation that needs to be had, as there are many, many ways to measure what is going on with the SOs as they engage with material. Some of those will support the learning and cultural transformation that the course is intended to foster, and others will actively hinder the transformations MES hopes to encourage. Hence why the assessment of programs and learning alike are so complex.
 
 **Resources**
-[Designing Criterion Referenced Assessment](https://files.eric.ed.gov/fulltext/EJ1066490.pdf) provides an overview of an alternative approach to traditional modes of assessment known as criterion-referencing, whereby clear, measurable criteria are used to set transparent and achievable learning outcomes in concert with the learner.
-[Instructional Strategies: The Ultimate Guide](https://tophat.com/blog/instructional-strategies/), Persaud, Top Hat Blog.
+* [Designing Criterion Referenced Assessment](https://files.eric.ed.gov/fulltext/EJ1066490.pdf) provides an overview of an alternative approach to traditional modes of assessment known as criterion-referencing, whereby clear, measurable criteria are used to set transparent and achievable learning outcomes in concert with the learner.
+* [Instructional Strategies: The Ultimate Guide](https://tophat.com/blog/instructional-strategies/), Persaud, Top Hat Blog.
 
 ## Equity and Justice in Education
 Teaching and learning are fundamentally human acts: we engage in learning from the moment we are born and we pass our knowledge from generation-to-generation, through all that we do. It takes explicit work on the part of the instructional team to create learning spaces that are fundamentally empowering and inclusive. How we frame our instruction can include or exclude.
