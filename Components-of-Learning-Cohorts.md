@@ -13,6 +13,7 @@ Organizing a learning cohort and their learning is broadly referred to as instru
 
 With that in mind, there are common components that will be needed for any learning cohort. We’ve broken them down below based on what is tangible and seen by learners versus built, designed, and decided on behind the scenes. We’ve also provided examples of how we applied these for State Officer, M.D. (SOMD): 
 
+![a diagram showing the flow and cyclical nature of the instructional design process (described in detail in the content below)](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/Cohort%20process.png)
 
 ### Start with the status quo
 It is important to explicitly call out the status quo when we talk about learning and instruction. To make a parallel with IT systems, this is like acknowledging that the dominant model for IT procurement has led to spending increasingly large amounts of money on ever-fewer vendors, ultimately yielding a situation where projects have a high risk of failure and the government has little control over their systems and process.
