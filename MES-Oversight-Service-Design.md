@@ -31,9 +31,10 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 |  Week of Dec 21 (mostly holiday)    |   <ul><li> Clean up combined blueprint </li><li> Plan for/begin scheduling conversations with other stakeholders</li></ul>|
 |  Week of Dec 28 (mostly holiday)    |   <ul><li> Finish cleaning up combined blueprint</li><li>Prep for/finish scheduling convos with other stakeholders</li><li>Start prep for Jan 14 roadmapping workshop</li></ul>|
 |  Week of Jan 4    |   <ul><li> Review cleaned up blueprint w/ core team </li><li> Interview external stakeholders about future state </li><li> Prep for next week’s workshops </li></ul>|
-|  Week of Jan 11    |   <ul><li> Jan 11: synthesizing stakeholder feedback w/ core team </li><li> Jan 14: core team workshop — map current efforts to future state; identify gaps; & take first pass at scoping experiments </li><li> Prep for next week’s roadmapping workshop</li> </ul>|
-|  Week of Jan 18    |   <ul><li> Roadmapping workshop (exact date TBD). Workshop goal: Prioritize and order potential experiments  </li> </ul>|
-|  Week of Jan 25    |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized efforts </li></ul>|
-|  Week of Feb 1   |   <ul><li> Review deliverables from above and discuss staffing of prioritized efforts </li></ul>|
+|  Week of Jan 11    |   <ul><li> Jan 11: synthesizing stakeholder feedback w/ core team </li><li> Jan 14: core team workshop — map current efforts to future state; identify gaps; & take first pass at scoping experiments </li></ul>|
+|  Week of Jan 18    |  <ul><li> Prep for next week’s roadmapping workshop</li></ul> |
+|  Week of Jan 25    |  <ul><li> Roadmapping workshop on 1/28. Workshop goal: Prioritize and order potential experiments  </li> </ul>|
+|  Week of Feb 1   |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized efforts </li></ul>|
+|  Week of Feb 8   |   <ul><li> Review deliverables from above and discuss staffing of prioritized efforts </li></ul>|
 | <img width="250"> | &nbsp; | 
 
