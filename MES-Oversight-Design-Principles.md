@@ -12,7 +12,7 @@ When we say "MES oversight," we mean any actions or activities stemming from DSG
 # Our design principles
 
 ## Keep people at the heart of everything we do.
-Processes and systems don't power the Medicaid & CHIP programs, people do. As such, we prioritize fostering collaborative relationships across CMS, the MES team, states, and territories, because our combined efforts have a huge impact on the public's experience of our programs.
+_Processes and systems_ don't power the Medicaid & CHIP programs, _people_ do. As such, we prioritize fostering collaborative relationships across CMS, the MES team, states, and territories, because our combined efforts have a huge impact on the public's experience of our programs.
 
 ## Tie every decision back to program outcomes and end-user needs.
 Every technology investment we make should directly improve how MES systems work for the people who use them, whether those users are members of the public, healthcare providers, or government employees. We reinforce this expectation in all of our interactions and communications.
