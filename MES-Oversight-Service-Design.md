@@ -12,7 +12,7 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 
 # Deliverables and links to learn more
 * [MES Oversight Service Design Charter](https://docs.google.com/document/d/1C1MszZXV_DSDtscht8yos72W2J15MtKw4P3ti-Kggg8/edit#heading=h.3vncskakmx4n)🔒
-* [MES Oversight Design Principles Draft](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/service-design-assets/MES%20Oversight%20Service%20Design%20Principles.pdf)
+* [MES Oversight Design Principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles)
 * [MES Oversight Research Mural](https://app.mural.co/t/gsa6/m/gsa6/1604938922214/fc403913fc5bb6c04350501bca97737ab0c4fa76)
 * [MES Service Design Research Plan](https://docs.google.com/document/d/1zzyFLMYnfFTropdP5UMMtULp3kOCKMcOTHFkLvJ8nuc/edit#heading=h.kenhkqclturq)🔒
 
