@@ -1,5 +1,3 @@
-# MES Oversight Design Principles
-
 Design principles help everyone involved in building and supporting Medicaid Enterprise Systems (MES) oversight stay focused and aligned on a shared vision of what it means to **truly orient the funding and oversight of MES investments toward directly improving Medicaid & CHIP program outcomes.** The principles should be specific enough to drive clear decisions, and broad enough to apply to all parts of MES oversight. 
 
 ### How we're intending for these principles to be used
