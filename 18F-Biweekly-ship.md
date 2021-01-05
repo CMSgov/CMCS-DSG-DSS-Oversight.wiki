@@ -1,3 +1,205 @@
+## 12/23/20
+
+Hi folks, 
+
+As the longest year in the history of years finally grinds to a close, we’ve had a super fruitful few weeks of reflecting on our work thus far and planning for our shared priorities for 2021. Now that we have a solid sense of where we’re headed, it’s time to get some REST and time away from the screen! We hope you each get some much-deserved time to slow down, eat something tasty, and do something restorative and fun with the long weekend(s) ahead. Can’t wait to dig back in in January!
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/cohort_12-23.jpg" width="75%" alt="A screenshot of our Zoom meeting gallery view from our ugly-sweater-themed Course 1 final reflection with the Learning Cohort">
+</p>
+
+**Completed**
+* Reflected on [Course 1](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/course/one/overview/) with the Learning Cohort, Nick & Liz
+* Based on these reflections, prioritized taking the existing cohort through Course 2 starting in January, and then bringing Courses 1 & 2 to additional cohorts after that
+* Shared [our approach](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Components-of-Learning-Cohorts) to developing and facilitating the State Officer, M.D. program with the MITRE team as they prepare to follow a similar model with their certification learning cohorts
+* Facilitated a service design workshop on 12/16 to arrive at our combined vision for the future of MES oversight, aligned with [our design principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles) (cleaned-up blueprint coming soon!)
+* Interviewed several State Officers about their experience thus far of using the Health Tracker, and several members of the MES leadership team to learn more about how they’d like to use Health Tracker data in their work
+* Used these insights to guide our [prioritization of improvements to the Health Tracker](https://app.mural.co/t/cmsmural6360/m/cmsmural6360/1596569564270/d3c81a141ea72d7b6c2db90da408f1b68d3c6ea0) for early 2021
+
+**Upcoming**
+* Cleaning up our combined future-state MES oversight service blueprint and seeking feedback on it from additional SOs, state systems & policy reps, and CMS policy reps (a [preview of where our service design work is headed](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design#timeline) is always available on Github!)
+* The State Officer, M.D. site will shortly be complete (after the transcription of the final conversation with colleagues at cloud.gov), and we will begin content smoothing, documenting the infrastructure, and migration to CMS’s preferred hosting.
+* With our newfound priorities for 2021 in hand, we’ll be working on solidifying our team’s staffing makeup for the next few months. Stay tuned for updates!
+
+**Needs from CMS**
+* Let us know when we should next check in on the hosting direction you want to take for the SO, MD materials! 😇
+* Nick’s helping us schedule interviews for the week of Jan 4 with other service design stakeholders
+
+**Upcoming OOO time**
+* Alex & Princess are both out 12/24-1/1
+* Amy is out 12/30-1/1
+
+**Holiday reading**
+
+[Matt here.] First, an interesting thought. I lived in Canterbury, England for five years. My housemates, however, were almost entirely international (as I was). What was fascinating to me was, in some ways, the things that unified and separated us. For example: my housemates, consistently, loved _Friends_; I had never seen it. That said, I assumed that [the Vince Guaraldi Trio](https://www.youtube.com/watch?v=_fh133ZO1AE&list=PLEpZan9S2GOFesp-gJqsdD80a7zoaflHa) defined the sound of the winter holidays _everywhere_. My Danish housemate, however, had _never_ seen the _Charlie Brown Christmas_ special, nor had ever heard the soundtrack from said special. It was a powerful moment of culture sharing. Moreso, we all agreed that our respective countries had some great foods and baked goods to share this time of year.
+
+That’s a long segue into some holiday reading, which goes nicely with jazz trio legends. Amy has translated the team’s work from GDocs to Github, and now we have some new design/process docs up and in our shared/public space. Nestled in those docs are a number of readings. **[Tanner’s article on equitable teaching](https://www.lifescied.org/doi/pdf/10.1187/cbe.13-06-0115) is, in many ways, a marvelous list of tools that can be used in _any_ facilitation setting, local or remote.** We continue to recommend it as a read, and if that isn’t enough, definitely pick up some bell hooks. :) 
+
+Wishing you a restful long weekend and a happy new year!
+
+Alex, Princess, Matt & Amy
+
+
+## 12/10/20
+
+We enter the time of darkness and portent; since humans were young, we’ve acknowledged that this is the bleakest time of the year (in the northern hemisphere), but with the lengthening of days comes hope and opportunity... except, of course, those members of our extended human family who decided Hawaii was just fine, thank you very much. Oh to be basking on those diamond shores...
+
+But industry keeps the dark at bay! What has everyone been up to?
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/principles_feedback_12-10.png" width="75%" alt="A screenshot of feedback about the MES Service Design Principles">
+</p>
+
+
+**Completed**
+* On [the State Officer, M.D. (SO, MD) course](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/State-Officer,-MD):
+  * Facilitated the final two lessons (3 and 4) of Course 1 with the Learning Cohort!
+  * Two more lessons (for Courses 4 and 5) drafted/complete, two new audio lessons queued for recording this week.
+  * Merging of the GH Pages and Federalist infrastructure is largely complete, and ready for specification to the final hosting target.
+* On the [MES Oversight Service Design](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design) side:
+  * Finalized [our design principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles) for all future oversight improvement work after incorporating feedback from colleagues at 18F & DSG
+  * Tested several of our in-flight oversight improvement efforts against our principles to assess if the principles are actionable enough, and brainstorm how best to integrate them into our design process moving forward
+
+**Upcoming**
+* Making SO, MD hosting/deployment decisions
+* Reflecting on Course 1 with the Learning Cohort and deciding how to proceed with Nick & Liz
+* Facilitating service design workshops on 12/9 and 12/16 to develop a shared map of our ideal future state of MES oversight ([a preview of where we’re headed](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design#timeline) is always available on Github!)
+* Interviewing several State Officers on their experience thus far of using the Health Tracker to inform future improvements
+
+**Needs from CMS**
+* Let us know when we should next check in on the hosting direction you want to take for the SO, MD materials!
+
+**Upcoming OOO time**
+* Alex & Princess are both out 12/25-1/1
+* Amy is out 12/24 and 12/31
+* Glenn is out 12/16-12/23 (Hannah will cover on agreements)
+
+**Weekend reading**
+
+“My life on the frontlines of fighting hate in America has been a study in what I've come to call revolutionary love.” Valarie Kaur is an activist and civil rights lawyer; her TEDxWomen talk from 2017, [Three Lessons of Revolutionary Love in a Time of Rage](https://www.ted.com/talks/valarie_kaur_3_lessons_of_revolutionary_love_in_a_time_of_rage?language=en), carries a timeless, powerful message of hope and compassion that befits the many celebrations that take place this time of year. As we work together to shape and build the systems—of technology, of people—that provide health for the people of this country, remember that our best selves are motivated by those works that are gifts to others. When Kaur speaks of love, it is that act of giving, with no expectation of receiving, that sets the stage for transformation and change in others. 
+
+Peace and love,
+ 
+Amy, Matt, Princess & Alex
+
+
+## 11/20/20
+
+Hi friends,
+
+🦃For this holiday edition we wish rest and good food for all of you!🦃 Our team wanted to share some [Thanksgiving cheer 🔒](https://docs.google.com/presentation/d/1ieeEo77JycHpoD0Dbgpky-LRKLK7Ree4BhAKi4CJbU0/edit#slide=id.gacc9073130_0_8) with you all. We’d love to see your turkey renditions if you’d like to add your own! 🎨  
+
+Over the last few weeks our team has been busy creating content for the Learning Cohort, co-creating design principles with a cross-org group (including 18F, MITRE, MES team leadership, a State Officer, and a state partner), and conducting research for both the MES Oversight service design efforts and to inform a birds-eye view of Health Tracker data. 
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/design_principles_11-20.png" width="75%" alt="A screenshot of a sticky note exercise to brainstorm our design principles">
+</p>
+
+Since introducing the Health Tracker to the State Officer team, we have seen submissions for 43 projects across 14 states! Of those projects, 19 are on track, 27 need monitoring, and 2 are marked as “off the rails.”
+
+We are really excited to continue building actionable tools and insights with you!
+
+**Completed**
+* Developed content for Course 3 for [State Officer, MD](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/) 
+* Facilitated [Lesson 2 of Course 1](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/course/one/capacity/) with the State Officer, MD Learning Cohort - [Lesson 3](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/course/one/procurement/) is now live! 
+* Facilitated a workshop to co-create design principles that will shape our MES oversight redesign work moving forward
+* Created a research and action plan for the MES Service Design work
+
+**Upcoming**
+* Continuing research for the MES Service Design work with the core team
+* Incorporating feedback from the core team & 18F colleagues into the next draft of our design principles 
+* Transitioning the State Officer, MD site to CMS hosting 
+* Continuing research and iteration on a birds-eye view of Health Tracker data 
+* Following up with State Officers about their experience using the Health Tracker
+
+**Upcoming OOO time**
+* Most of the 18F team is out Nov 26-27
+
+**Weekend reading**
+
+[Three Myths of Behavior Change - What You Think You Know That You Don't](https://www.youtube.com/watch?v=l5d8GW6GdR0) by Jeni Cross. As we work on new processes and ways to work, the actual thing we’re really hoping to change is behavior. This is a great TED talk about what is often our biggest enemy when trying to change behavior: common sense. 
+
+We’re thankful to be on this journey with you!
+ 
+Amy, Matt, Princess & Alex
+
+
+## 11/9/20
+
+Hi friends,
+
+📬 🗳️ 🇺🇸 It has been an exciting year this past two weeks! 📬 🗳️ 🇺🇸 Once again, the US government has engaged in its four-year practice of hearing directly from voters. I hope we can all agree that the citizens who stepped up to monitor and count the vote this year, as well as our colleagues in the Postal Service, all deserve special thanks and recognition for the critical and important work they continue to do. 
+
+However, elections do not keep us from the essential work of serving the people. Over the last two weeks we made exciting progress continuing the support of State Officers as they monitor health of DDI projects in new ways. 
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/health_tracker_roadmap_11-9.png" width="75%" alt="A screenshot of our roadmap for rolling out the Health Tracker">
+</p>
+
+Since introducing the Health Tracker to the State Officer team, we have seen submissions for 33 projects across 14 states! Of those projects 19 are on track, 25 need monitoring, and 1 is marked as off the rails.
+
+
+**Completed**
+* The State Officer, M.D. course 2 is drafted and ready for review/future use.
+* A hosting solution for the course website (Github Pages) was identified and tested.
+* We had a great Retro with CMS and set up a plan for a meeting defrag.
+* Met and shared resources with the Content Support Center team on Health Tracker to aid in their work on SMC content standards.
+* Updated the Health Tracker Roadmap
+* Kicked off our MES Service design team and prepped for upcoming workshops 
+
+**Upcoming**
+* Conducting research interviews with CMS stakeholders for leadership view development and MES Service Design research
+* Continuing to write and post course materials that cover more of the Health Rubric
+* Facilitating the Design Principles workshop with the MES Service Design Team
+
+**Upcoming OOO time**
+* Veteran’s Day - Nov 11
+
+**Weekend reading**
+
+(Matt here.) Most weekends, I find myself looking for something to listen to while working around the house. Given a choice between something funky and a “podcast” about QASPs, or Quality Assurance Surveillance Plans, I always go for the latter. I mean, who doesn’t love some podcast-goodness about QASPs!?! As part of the State Officer, M.D. course, we recorded a 30m conversation with Randy Hart, a member of 18Fs acquisition team, and a co-author on [the State Field Guide](https://derisking-guide.18f.gov/state-field-guide/). [Give it a listen, and enjoy all of the QASP-y goodness!](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/preview/jadudm/cms-htmd/staging/rubric/pf-high-2/#active-listening-a-conversation-on-qasps-60m-30m--30m-solo)
+
+Be well, have fun, and sleep more,
+
+Princess, Amy, Matt, & Alex
+
+
+## 10/22/20
+
+Hi friends, 
+
+🍁 Class is officially in session for the first State Officer, M.D. learning cohort! 🍁  We held our first session with the cohort this past week and everyone is excited to dive into the content. If you’re curious to read the syllabus and upcoming lessons, everything is online—[feel free to follow along](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/)! 
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/SOMD_10-22.png" width="75%" alt="A screenshot of the State Officer, M.D. learning site">
+</p>
+
+Since introducing the Health Tracker to the State Officer team, we have seen submissions for 15 projects across 10 states! Overall we have 25 projects tracked, with 10 on track, 11 that need monitoring, and 1 that is off the rails. We’re also starting to collect some great insights into different ways State Officers manage projects with their states. 
+
+**Completed**
+* Kicked off the Health Tracker Learning Cohort and delivered the materials for the kickoff and first lesson 
+* Nailed down workshop dates and details for the MES Service Design work and planned the first workshop 
+* Started a dialogue with the Content Support Center to clarify how we can best collaborate 
+* Revisited the Health Tracker Roadmap and aligned on next steps
+
+**Upcoming**
+* Building out the leadership use case/view of the Health Tracker
+* Kicking off the MES Service Design work 
+* Developing and facilitating additional lessons for the Health Tracker learning cohort
+
+**Upcoming OOO time**
+* Alex OOO Fri-Mon, Nov 6-9
+* Amy OOO Fri, Nov 6
+
+**Weekend reading**
+
+[Principles for a Digital Future](https://www.audit-scotland.gov.uk/uploads/docs/report/2017/briefing_170511_digital_future.pdf): This is a report put together in 2017 by Audit Scotland, Audit Scotland is a statutory body that helps the Auditor General for Scotland and the Accounts Commission check that organizations spending public money use it properly, efficiently and effectively. It covers themes they’ve seen across government projects both in Scotland and around the world and connect directly with the work the MES team is doing. 
+
+Hope you all have a restful weekend,
+
+Princess, Amy, Matt, & Alex
+
+
 ## 10/9/20
 
 Hi folks, 
