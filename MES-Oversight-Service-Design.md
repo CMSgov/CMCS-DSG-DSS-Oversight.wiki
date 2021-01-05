@@ -11,7 +11,7 @@ We believe utilizing a service design approach to facilitate this shift will hel
 This approach will be grounded in Medicaid program outcomes, measures, and KPIs, which inform the MES Team’s review and approval of state IT planning, funding requests, vendor acquisitions, system implementation, and ongoing operations and maintenance funding.
 
 # Deliverables and links to learn more
-* [MES Oversight Service Design Charter](https://docs.google.com/document/d/1C1MszZXV_DSDtscht8yos72W2J15MtKw4P3ti-Kggg8/edit#heading=h.3vncskakmx4n)🔒
+* [MES Oversight Service Design Charter](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design-Charter)
 * [MES Oversight Design Principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles)
 * [MES Oversight Research Mural](https://app.mural.co/t/gsa6/m/gsa6/1604938922214/fc403913fc5bb6c04350501bca97737ab0c4fa76)
 * [MES Service Design Research Plan](https://docs.google.com/document/d/1zzyFLMYnfFTropdP5UMMtULp3kOCKMcOTHFkLvJ8nuc/edit#heading=h.kenhkqclturq)🔒
