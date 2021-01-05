@@ -6,6 +6,10 @@ The MES Health Tracker is ALIIIIVE! We were thrilled to finally share the Tracke
 
 We’re also thrilled to have welcomed Matt Jadud to the team, who’s already giving shape to our learning curriculum to get the SO team geared up to use the Health Tracker confidently with their states. 
 
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/tracker_10-9.png" width="75%" alt="A screenshot of the Health Tracker Gallery view, displaying the summaries of three projects from Idaho">
+</p>
+
 **Completed**
 * Added [an overview of the Health Tracker 🔒](https://share.cms.gov/center/CMCS/DSG/DSS/MESWiki/Indicators%20of%20Project%20Health.aspx) to the SO SharePoint wiki
 * Shared the Health Tracker with the SO team via the most recent All Teams & Office Hours meetings
@@ -38,6 +42,10 @@ Princess, Amy, Matt, & Alex
 Hi folks, 
 
 We’re thrilled to be on track to share the first iteration of our Health work with the broader State Officer team at next week’s All Teams meeting! We've been working with Nick, Liz, Carenza & Dion to hone our framing and messaging and are excited to start hearing feedback from the rest of the SO team!
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/tracker_9-25.png" width="75%" alt="A screenshot of the Health Tracker Gallery view, displaying the summaries of four example projects from Alabama">
+</p>
 
 **Completed**
 * We decided with Nick & Liz to convert the “health rubric” from [a Mural board](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2) into [an Airtable form](https://airtable.com/shrsMy2dpZDPbWTXW) to make it easier to input and view data at scale.
@@ -74,6 +82,10 @@ Hi folks,
 We hope you all had a restful holiday weekend. Our team is getting back into the swing of things and excited to share what we’ve been up to!
 
 Over the last few weeks we worked with Liz and Sam on documenting a process for managing content and work in Zenhub, [synthesized our latest round of Health Rubric research into next steps](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Health-Rubric-research-findings-(Aug-'20)) with Nick, and started planning to roll out the first Health deliverables to the broader State Officer group. We also did some reflecting with CMS on how the engagement has gone so far and how we may shift moving forward. Thanks to everyone involved for your time and great conversation! We’re excited to continue this journey with you. 
+
+<p align="center">
+<img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/rubric_research_9-9.png" width="75%" alt="A screenshot of research insights on sticky notes">
+</p>
 
 **Completed**
 
