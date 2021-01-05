@@ -1,3 +1,38 @@
+## 10/9/20
+
+Hi folks, 
+
+The MES Health Tracker is ALIIIIVE! We were thrilled to finally share the Tracker with the State Officer team at last week’s All Teams meeting and this week’s Office Hours, where Nick & Carenza did a great job walking the team through the tool and the context. We’re delighted to have already seen 12 new entries for 7 different states show up from SOs already digging in and using the tool! 
+
+We’re also thrilled to have welcomed Matt Jadud to the team, who’s already giving shape to our learning curriculum to get the SO team geared up to use the Health Tracker confidently with their states. 
+
+**Completed**
+* Added [an overview of the Health Tracker 🔒](https://share.cms.gov/center/CMCS/DSG/DSS/MESWiki/Indicators%20of%20Project%20Health.aspx) to the SO SharePoint wiki
+* Shared the Health Tracker with the SO team via the most recent All Teams & Office Hours meetings
+* Gave some shape to [the learning approach for the SO team 🔒](https://docs.google.com/document/d/1_YxDro7bicDKa697OIi8NkzAXoCxWZVRhNnwD3wJCL8/edit#heading=h.e5gbdoawf7s3) with Liz, Nick & Sam, including mapping out an initial lesson draft for the first SO learning course 
+
+**Upcoming**
+* Prepping for service design work kickoff & initial design principles workshop
+* Prepping to get started with the first learning cohort the week of Oct 19th
+* Starting to flesh out the leadership use case/view of the Health Tracker
+
+**Needs from CMS**
+* Ed & Nick: identifying core team members & offering dates for service design kickoff (1 hour the week of Oct 19) & first workshop (2 hours the week of Oct 26)
+* Liz: identifying all SO participants for the first learning cohort
+
+**Upcoming OOO time**
+* Alex OOO Fri Oct 9
+* Princess OOO Oct 12-16
+
+**Weekend reading**
+
+[The De-risking Government Technology Guide](https://derisking-guide.18f.gov/): 18F recently published two guides for de-risking technology projects. One is specifically for federal agencies and a companion guide for states. We link to this resource in the Health Tracker and think that it could be a helpful resource for all involved in improving MES oversight. 
+
+Hope you all have a restful long weekend,
+
+Princess, Amy, Matt, & Alex
+
+
 ## 9/25/20
 
 Hi folks, 
