@@ -17,5 +17,7 @@
 - [Certification Workstream](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Certification-Workstream)
 
 ## MES Oversight Service Design
-- [MES Oversight Service Design](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design)
+- [Service Design Workstream](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design)
+- [Charter](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design-Charter)
+- [[MES Oversight Design Principles]]
 
