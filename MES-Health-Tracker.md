@@ -22,8 +22,8 @@ We are developing a standard approach to continuously assess and visualize the h
 
 ## Latest deliverables
 - [Active Development Health Rubric Mural](https://app.mural.co/t/gsa6/m/gsa6/1593627219860/24d48fac2cd81e50723ca27920677c4b6bf94ba2), revised 9/28/2020
-- [MES Health Tracker (Airtable data view)](https://airtable.com/tbloFGnWb4knidXzb/viwpSNDfoBrdCiwJN?blocks=hide), (ongoing revision as new data is added)
-- [Health Tracker submission form](https://airtable.com/shrsMy2dpZDPbWTXW), revised 9/28/2020
+- MES Health Tracker (Airtable data view)
+- Health Tracker submission form, revised 9/28/2020
 - [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline), revised 9/21/2020
 
 ## Research and testing
