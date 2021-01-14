@@ -25,7 +25,6 @@ The SOMD materials were developed with these values in mind, and structured in a
 
 ## Resources + Process documentation
 * [Components of Learning Cohorts](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Components-of-Learning-Cohorts) 
-* [State Officer, MD site](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/)
 * [Health Tracker](https://airtable.com/shrsMy2dpZDPbWTXW) 
 * [Health Rubric](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/rubric/)
 * [Biweekly updates](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/18F-Biweekly-ship) 
