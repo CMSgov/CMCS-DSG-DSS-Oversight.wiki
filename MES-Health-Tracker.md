@@ -25,7 +25,6 @@ We are developing a standard approach to continuously assess and visualize the h
 - [MES Health Tracker (Airtable data view)](https://airtable.com/tbloFGnWb4knidXzb/viwpSNDfoBrdCiwJN?blocks=hide), (ongoing revision as new data is added)
 - [Health Tracker submission form](https://airtable.com/shrsMy2dpZDPbWTXW), revised 9/28/2020
 - [Health Tracker release timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-release-timeline), revised 9/21/2020
-- [State Officer, M.D.](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Health-Tracker-course), revised 10/23/2020
 
 ## Research and testing
 
