@@ -9,7 +9,7 @@ As the longest year in the history of years finally grinds to a close, we’ve h
 </p>
 
 **Completed**
-* Reflected on [Course 1](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/course/one/overview/) with the Learning Cohort, Nick & Liz
+* Reflected on Course 1 with the Learning Cohort, Nick & Liz
 * Based on these reflections, prioritized taking the existing cohort through Course 2 starting in January, and then bringing Courses 1 & 2 to additional cohorts after that
 * Shared [our approach](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Components-of-Learning-Cohorts) to developing and facilitating the State Officer, M.D. program with the MITRE team as they prepare to follow a similar model with their certification learning cohorts
 * Facilitated a service design workshop on 12/16 to arrive at our combined vision for the future of MES oversight, aligned with [our design principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles) (cleaned-up blueprint coming soon!)
@@ -100,8 +100,8 @@ Since introducing the Health Tracker to the State Officer team, we have seen sub
 We are really excited to continue building actionable tools and insights with you!
 
 **Completed**
-* Developed content for Course 3 for [State Officer, MD](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/) 
-* Facilitated [Lesson 2 of Course 1](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/course/one/capacity/) with the State Officer, MD Learning Cohort - [Lesson 3](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/course/one/procurement/) is now live! 
+* Developed content for Course 3 for State Officer, MD
+* Facilitated Lesson 2 of Course 1 with the State Officer, MD Learning Cohort - Lesson 3 is now live! 
 * Facilitated a workshop to co-create design principles that will shape our MES oversight redesign work moving forward
 * Created a research and action plan for the MES Service Design work
 
@@ -157,8 +157,7 @@ Since introducing the Health Tracker to the State Officer team, we have seen sub
 
 **Weekend reading**
 
-(Matt here.) Most weekends, I find myself looking for something to listen to while working around the house. Given a choice between something funky and a “podcast” about QASPs, or Quality Assurance Surveillance Plans, I always go for the latter. I mean, who doesn’t love some podcast-goodness about QASPs!?! As part of the State Officer, M.D. course, we recorded a 30m conversation with Randy Hart, a member of 18Fs acquisition team, and a co-author on [the State Field Guide](https://derisking-guide.18f.gov/state-field-guide/). [Give it a listen, and enjoy all of the QASP-y goodness!](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/preview/jadudm/cms-htmd/staging/rubric/pf-high-2/#active-listening-a-conversation-on-qasps-60m-30m--30m-solo)
-
+(Matt here.) Most weekends, I find myself looking for something to listen to while working around the house. Given a choice between something funky and a “podcast” about QASPs, or Quality Assurance Surveillance Plans, I always go for the latter. I mean, who doesn’t love some podcast-goodness about QASPs!?! As part of the State Officer, M.D. course, we recorded a 30m conversation with Randy Hart, a member of 18Fs acquisition team, and a co-author on [the State Field Guide](https://derisking-guide.18f.gov/state-field-guide/). 
 Be well, have fun, and sleep more,
 
 Princess, Amy, Matt, & Alex
@@ -168,7 +167,7 @@ Princess, Amy, Matt, & Alex
 
 Hi friends, 
 
-🍁 Class is officially in session for the first State Officer, M.D. learning cohort! 🍁  We held our first session with the cohort this past week and everyone is excited to dive into the content. If you’re curious to read the syllabus and upcoming lessons, everything is online—[feel free to follow along](https://federalist-eb7b399c-56d9-4c6b-b524-27e0627cdd86.app.cloud.gov/site/jadudm/cms-htmd/)! 
+🍁 Class is officially in session for the first State Officer, M.D. learning cohort! 🍁  We held our first session with the cohort this past week and everyone is excited to dive into the content. If you’re curious to read the syllabus and upcoming lessons, everything is online! 
 
 <p align="center">
 <img src="https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/SOMD_10-22.png" width="75%" alt="A screenshot of the State Officer, M.D. learning site">
