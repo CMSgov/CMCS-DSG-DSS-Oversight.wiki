@@ -35,7 +35,11 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 |  Week of Jan 11    |   <ul><li> Jan 11: synthesizing stakeholder feedback w/ core team </li><li> Jan 14: core team workshop — map current efforts to future state; identify gaps; & take first pass at scoping experiments </li></ul>|
 |  Week of Jan 18    |  <ul><li> Prep for next week’s roadmapping workshop</li></ul> |
 |  Week of Jan 25    |  <ul><li> Roadmapping workshop on 1/28. Workshop goal: Prioritize and order potential experiments  </li> </ul>|
-|  Week of Feb 1   |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized efforts </li></ul>|
-|  Week of Feb 8   |   <ul><li> Review deliverables from above and discuss staffing of prioritized efforts </li></ul>|
+|  Week of Feb 1   |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized initiatives </li></ul>|
+|  Feb 8-Mar 12  |   <ul><li> Outline approach for maintaining ongoing alignment across prioritized initiatives </li></ul>|
+|  Weeks of Mar 15 & 22   |   <ul><li> Develop initial "alignment toolkit" to support ongoing alignment across prioritized initiatives </li></ul>|
+|  Week of Mar 29   |   <ul><li> Begin using alignment toolkit with initiative POs, collecting Project Briefs + definitions of done </li></ul>|
+|  Weeks of Apr 5 & 12   |   <ul><li> Complete collection of initiative Project Briefs + definitions of done; identify untapped areas of opportunity not covered by current initiatives for the service design team to potentially explore next </li></ul>|
+|  Week of Apr 19   |   <ul><li> Identify and scope the initiative the service design team will take on next </li></ul>|
 | <img width="250"> | &nbsp; | 
 
