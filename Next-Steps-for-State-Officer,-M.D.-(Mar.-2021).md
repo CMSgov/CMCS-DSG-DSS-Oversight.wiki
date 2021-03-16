@@ -21,91 +21,14 @@ The below outlines our vision for the future roll-out of SOMD:
 
 Plan for the next cohorts
 =========================
-
-|\
- |
-
-Planned model  
-
-Starting the week of March 29
-
- |
-|
-
-Calendar time
-
- |
-
--   15 weeks to complete Courses 1 and 2 (with breaks and flex weeks built in)
-
--   1- 2 cohorts running simultaneously
-
--   Decision: Date/time TBD (based on people in the cohort)
-
--   Decision: Kickoff week of March 29
-
- |
-|
-
-Cohort group size
-
- |
-
--   6 - 8 SOs
-
--   SOs in cohorts to form small groups/pairs of 2-3 outside of larger group discussion
-
--   Decision: Starting w/ volunteer interest 
-
- |
-|
-
-Facilitators
-
- |
-
--   18F
-
--   Pilot SO facilitators?
-
--   Decision: Ric + Carenza will pair with 18F to facilitate - exact structure TBD based on number of cohorts
-
- |
-|
-
-Guest appearances
-
- |
-
--   Leadership (for second half of Course 2 lessons)
-
--   Podcast subjects or other SMEs
-
- |
-|
-
-Total # of SOs (in this round)
-
- |
-
--   12 - 16
-
- |
-|
-
-SO time / week
-
- |
-
--   2.5 hr/week
-
--   1 hour discussion
-
--   1 hour individual prep
-
--   ½ hour small group
-
- |
+|                                |                                                                               Planned model   Starting the week of March 29                                                                               |   |
+|--------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|---|
+| Calendar time                  | 15 weeks to complete Courses 1 and 2 (with breaks and flex weeks built in) 1- 2 cohorts running simultaneously Decision: Date/time TBD (based on people in the cohort) Decision: Kickoff week of March 29 |   |
+| Cohort group size              | 6 - 8 SOs SOs in cohorts to form small groups/pairs of 2-3 outside of larger group discussion Decision: Starting w/ volunteer interest                                                                    |   |
+| Facilitators                   | 18F Pilot SO facilitators? Decision: Ric + Carenza will pair with 18F to facilitate - exact structure TBD based on number of cohorts                                                                      |   |
+| Guest appearances              | Leadership (for second half of Course 2 lessons) Podcast subjects or other SMEs                                                                                                                           |   |
+| Total # of SOs (in this round) | 12 - 16                                                                                                                                                                                                   |   |
+| SO time / week                 | 2.5 hr/week 1 hour discussion 1 hour individual prep ½ hour small group                                                                                                                                   |   |
 
 18F involvement as facilitators and trainers
 --------------------------------------------
