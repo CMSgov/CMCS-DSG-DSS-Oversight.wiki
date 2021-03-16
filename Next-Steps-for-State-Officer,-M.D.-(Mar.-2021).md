@@ -62,8 +62,6 @@ SO involvement as facilitators-in-training 
 
 Facilitator learning goals
 
--   G
-
 -   At the end, the MES Team could have a handful of facilitators who will be better prepared to support future SOMD cohorts. 
 
 MES leadership involvement as "special guests"
