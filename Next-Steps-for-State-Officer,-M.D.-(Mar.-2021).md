@@ -1,6 +1,3 @@
-Next Steps for State Officer, M.D.
-
-February 25, 2021
 
 Background
 ----------
