@@ -6,7 +6,7 @@ In support of the effort toward a more consistent and outcomes-oriented approach
 
 To support this foundational change in how State Officers interact with their states, we launched State Officer, M.D. (SOMD), a professional development program designed to support the culture shift represented by the Health Tracker and Health Rubric tools. The SOMD courses are structured around the 21 rows/health signals of the Health Rubric, with each lesson mapping to a particular health signal.
 
-We outlined our plans in the [Learning Cohort Outline](https://docs.google.com/document/d/1_YxDro7bicDKa697OIi8NkzAXoCxWZVRhNnwD3wJCL8/edit#heading=h.kgjxqa7st4lc), and after discussing [how to scale SOMD](https://docs.google.com/document/d/1eN3Y_-JlJse7Tv_NkRXoEr__cgIV-jbxJu2t7gWc42I/edit#heading=h.ekno30gg7irx), we decided that the first cohort would complete Course 1 and 2 of SOMD. This pilot cohort will complete both courses on March 8. This document lays the path forward for subsequent cohorts of state officers to complete Courses 1 & 2 of SOMD.
+We outlined our plans in the [Learning Cohort Outline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Components-of-Learning-Cohorts), and after discussing [how to scale SOMD](https://docs.google.com/document/d/1eN3Y_-JlJse7Tv_NkRXoEr__cgIV-jbxJu2t7gWc42I/edit#heading=h.ekno30gg7irx), we decided that the first cohort would complete Course 1 and 2 of SOMD. This pilot cohort will complete both courses on March 8. This document lays the path forward for subsequent cohorts of state officers to complete Courses 1 & 2 of SOMD.
 
 Future of SOMD cohorts
 ----------------------
