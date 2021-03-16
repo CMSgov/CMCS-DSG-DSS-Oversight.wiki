@@ -91,102 +91,22 @@ Leadership would relate the topics of vendor contracts, user experience, user te
 
 -   30 min debrief with 18F
 
-Cohort schedule 
-================
-
-|
-
-Date
-
- |
-
-Activities
-
- |
-|
-
-Week of 3/15
-
- |
-
--   SO Co-facilitators present at all teams for share out + recruiting
-
--   CMS POs begin to capture interest 
-
--   18F + SO Co-facilitators start chatting in teams and finding collaboration times 
-
- |
-|
-
-Week of 3/22
-
- |
-
--   CMS POs finalize cohort members 
-
--   CMS POs schedule cohort meeting times
-
--   CMS POs spin up Teams channels for cohorts
-
--   CMS POs identify leadership members for kickoff 
-
--   18F + SO Co-facilitators meet to plan kickoff + discuss how we'll work together 
-
--   18F + SO Co-facilitators share kickoff materials in Teams 
-
- |
-|
-
-Week of 3/29
-
- |
-
--   New cohorts kickoff!
-
- |
-|
-
-Week of 5/3 
-
-(building in an extra week for flexibility)
-
- |
-
--   Cohorts wrap up and reflect on Course 1
-
--   To decide: do we want to intentionally capture evidence/metrics here? If so, how?
-
- |
-|
-
-Week of 5/17
-
-(building in a week off between Courses)
-
- |
-
--   Cohorts start Course 2 
-
- |
-|
-
-Week of 7/5
-
-(building in an extra week for flexibility)
-
- |
-
--   Cohorts wrap up and reflect on Course 2 
-
--   To decide: do we want to intentionally capture evidence/metrics here? If so, how?
-
- |
-|
-
-Week of 7/12
-
- |
-
--   SO Co-facilitators, CMS POs, 18F synthesize feedback and sketch out next steps 
-
- |
+|                           Date                           |                                                                                                                                                   Activities                                                                                                                                                   |
+|:--------------------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Week of 3/15                                             | SO Co-facilitators present at all teams for share out + recruiting CMS POs begin to capture interest  18F + SO Co-facilitators start chatting in teams and finding collaboration times                                                                                                                         |
+| Week of 3/22                                             | CMS POs finalize cohort members  CMS POs schedule cohort meeting times CMS POs spin up Teams channels for cohorts CMS POs identify leadership members for kickoff  18F + SO Co-facilitators meet to plan kickoff + discuss how we’ll work together  18F + SO Co-facilitators share kickoff materials in Teams  |
+| Week of 3/29                                             | New cohorts kickoff!                                                                                                                                                                                                                                                                                           |
+| Week of 5/3  (building in an extra week for flexibility) | Cohorts wrap up and reflect on Course 1 To decide: do we want to intentionally capture evidence/metrics here? If so, how?                                                                                                                                                                                      |
+| Week of 5/17 (building in a week off between Courses)    | Cohorts start Course 2                                                                                                                                                                                                                                                                                         |
+| Week of 7/5 (building in an extra week for flexibility)  | Cohorts wrap up and reflect on Course 2  To decide: do we want to intentionally capture evidence/metrics here? If so, how?                                                                                                                                                                                     |
+| Week of 7/12                                             | SO Co-facilitators, CMS POs, 18F synthesize feedback and sketch out next steps                                                                                                                                                                                                                                 |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
+|                                                          |                                                                                                                                                                                                                                                                                                                |
