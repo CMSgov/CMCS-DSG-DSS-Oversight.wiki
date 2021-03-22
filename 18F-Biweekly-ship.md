@@ -14,7 +14,18 @@ We’re looking forward to getting rolling with another cohort on the SOMD cours
 * Beginning to sketch out the course timeline for the second SOMD cohort
 * Meeting with the SOMD peer facilitators to start planning how we’ll collaborate throughout the course
 * Publishing the service design alignment toolkit on Github in prep for Nick & Ed’s initial conversations with in-flight initiative POs to set expectations around ongoing alignment and capture definitions of done for each initiative’s current milestone
-* “Eating our own dogfood” by using our updated project brief template and 30-minute pitch process to decide which initiative the service design team should take on next
+* “Eating our own dogfood” by using our updated project brief template and 30-minute pitch process to decide which initiative the service design team should take on next.
+
+**Extracurricular reading**
+This article from the online magazine on technology Real Life contemplates the perils of predictive writing. 
+
+
+All the best,
+
+Alex, Amy, & Ron
+
+
+
 
 
 ## 12/23/20
