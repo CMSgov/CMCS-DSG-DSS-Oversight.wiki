@@ -1,3 +1,22 @@
+## 3/22/21
+
+Another two weeks in the books! Princess wrapped up her time on the project, and we’re SO grateful for her incredible work — thank you and we’ll miss you, Princess! 
+
+In general, as you know, things have been a bit quieter these past couple weeks while we wait for some CMS decisions and next steps to shake out on both the SOMD & service design fronts, but we’ve been taking some of that time to evaluate where we thought we’d be at this time versus where we are. Using those benchmarks, we’re starting to plot the next stage of the course and beyond, as this first sprint showed us that these milestones pass quickly. 
+
+We’re looking forward to getting rolling with another cohort on the SOMD course (with the help of some new SO co-facilitators!), and excited to start sketching out a few potential initiatives we could take on in the service design realm. Onwards!
+
+**Completed**
+* Completed V1 of all components of our service design “alignment toolkit” (woo hoo!)
+* Reviewed overall engagement goals & metrics from our initial project charter and considered new metrics for the next phase of work
+
+**Upcoming**
+* Beginning to sketch out the course timeline for the second SOMD cohort
+* Meeting with the SOMD peer facilitators to start planning how we’ll collaborate throughout the course
+* Publishing the service design alignment toolkit on Github in prep for Nick & Ed’s initial conversations with in-flight initiative POs to set expectations around ongoing alignment and capture definitions of done for each initiative’s current milestone
+* “Eating our own dogfood” by using our updated project brief template and 30-minute pitch process to decide which initiative the service design team should take on next
+
+
 ## 12/23/20
 
 Hi folks, 
