@@ -9,4 +9,4 @@
 - [State Officer, MD](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/State-Officer,-MD)
 - [Service Design Workstream](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design)
 - [eAPD](https://github.com/CMSgov/eAPD/wiki)
-- [Certification Workstream](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Certification-Workstream)
+- [SMC Rollout](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Certification-Workstream)
