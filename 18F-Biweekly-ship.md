@@ -24,6 +24,46 @@ All the best,
 
 Alex, Amy, & Ron
 
+## 2/11/21
+
+Hi folks, 
+
+As Matt’s time on the project winds down (😭), we’re thrilled to welcome Ron Bronson back to the CMS world to pick up the Learning Cohort mantle with Princess (some of you may remember Ron from a few early stints of content strategy magic on eAPD)!
+
+
+Meanwhile, we hit a big milestone in our service design work this week, arriving at an initial roadmap for CMS’s next 6 months of oversight improvement work — nice work, team!
+
+
+
+
+**Completed**
+* Our service design roadmapping workshop on 2/10 yielded lively debate, clarifying revelations, and initial decisions around the scope of CMS’s next 6 months of work improving oversight! Synthesized version coming soon after some cleanup work.
+* Our first SO, MD learning cohort is already halfway through Course 2!
+* We’re hard at work getting Ron up to speed and ready to dive in
+
+**Upcoming**
+Next week we’ll be at the penultimate lesson for Course 2, woo hoo! State Officers will be discussing user experience, linking the lesson to real-life examples, and taking a moment to think about what red, yellow, and green signs mean and how we might operationalize them. 
+The service design core team will be refining the details of our oversight improvement roadmap and bringing that back to the wider feedback group for input
+
+**Weekend reading**
+
+This isn’t quite “weekend reading,” but it’s a tool that an some engineer on our team recently learned about from colleagues in our content chapter, and that engineer is really excited about it. It’s called hemingwayapp (http://hemingwayapp.com/).
+
+What does that 👆paragraph look like in the app?
+
+
+HemingwayApp helps you simplify your writing. If you are trying to write in plain language, this app (which runs in the browser only -- no server-side components) will help you keep things simple. We think “grade level” is a bit demeaning as a measure, so instead we encourage people to think of it as a “complexity measure.” If you get your writing down to a complexity of 6-8, you’re on the road to plain language!
+
+Here’s the first paragraph again, this time plain-language-ified:
+
+
+SO GOOD! (I suspect sentence three would do well to eliminate the double use of “it,” and instead have an explicit subject… but, we’ll leave that as an exercise for the reader… 😀)
+
+
+Aspiring to concision, 
+Amy, Alex, Princess, Ron, & Matt
+
+
 ## 1/14/21
 Welcome back from winter holidays — we’re excited for what 2021 has in store! 
 
