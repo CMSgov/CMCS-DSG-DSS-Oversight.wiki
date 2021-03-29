@@ -7,9 +7,9 @@ Technology and information are enabling forces for the effective operation and i
 
 ## Current Initiatives
 
-| **Project Name** | **Description** | **Partner Lead** | **Project Brief** |
-| --- | --- | --- | --- |
-| eAPD| [description from brief here] | Fearless | [brief link and/or link to wiki goes here] |
+| **Project Name** | **Description** | **Partner Lead** | **Project Brief** | **More Info** |
+| --- | --- | --- | --- | --- |
+| eAPD| [description from brief here] | Fearless | [brief link] | [repo or other link] |
 
 
 [Project Board Snapshot goes here 👆]
