@@ -24,6 +24,66 @@ All the best,
 
 Alex, Amy, & Ron
 
+## 3/5/21
+Hi folks,   
+
+We hit a big milestone over the last few weeks with the completion of the first State Officer, MD (SOMD) cohort! Six State Officers joined us over the past few months to cover the lessons for all of the "high priority" signals of the Health Rubric. Our team was honored to facilitate and learn alongside this amazing group and see their growth along the way. Here a few things State Officers had to say about their experience:
+
+"\[SOMD\] is really advancing analytical ability, which you may be able to use for an APD, it's advancing your analytical skill set, ability to come up with questions, and ask them in different ways... a lot of other trainings are looking for specific answers to specific questions. With \[SOMD\] we learn more about how to be analysts."
+
+"It was so great, after a long day of work, and dealing with challenges coming left and right, having new experiences with video, or discussion... it prompted me to do more research whenever I wanted to go deeper."  
+
+![](https://lh3.googleusercontent.com/XINtsuSj9crRLLwIWUqpz3PwespOYIlkXioNhawclbx3sj3YNTOLY1bveff-tRZgVxQF8LjnwcC1H49nHceTyp0Y-EA0oZOIielrkgDu7u88mPlwc1K5AixMvnymBcKE_OX4W8sW)  
+  
+
+Completed
+
+* Completed SOMD Course 2 with the learning cohort & held overall reflection
+* Outlined our plan for starting up the next SOMD cohort
+* Clarified the engagement model and defined immediate next steps for the service design team and captured them in [this doc](https://docs.google.com/document/d/19RzkoG4H5KJLjbJM3iNGAszgP1baz_zsDfFU5JHS2wM/edit)  
+
+Upcoming
+
+* Finalize details needed to spin up the next learning cohorts (like starting onboarding for our State Officer co-facilitators, woo hoo!) 
+* Complete V1 of components of our our [Service Design Alignment Toolkit](https://docs.google.com/document/d/19RzkoG4H5KJLjbJM3iNGAszgP1baz_zsDfFU5JHS2wM/edit#heading=h.9b8nix2momox) (exciting things like a cleaned up Future Blueprint, Design Principles Implementation Guide, initiative tracking and management best practices, and updated project framing docs)
+* Support Nick & Ed in having convos with individual CMS POs to establish "definitions of done" for the current milestone of each in-flight oversight improvement initiative
+
+Weekend reading
+
+\[One last weekend reading from Matt\] You can't visit Kentucky without feeling the bluegrass between your toes. The Berea Bluegrass Ensemble is just one of the many gems of Berea College. Mentored by my dear friend Al White, the students in this ensemble write, sing, play, and perform around the world. Theo (vocals, fiddle, guitar) and Brena (vocals, banjo, mandolin) were a brother and sister pair who were part of the group while I was faculty at Berea. 
+
+Fire up the YouTube: [Stay By My Side](https://www.youtube.com/watch?v=4piZ8im29SQ), [Gospel Ship](https://www.youtube.com/watch?v=QvfgOglqH3o), and [Two Tums Man](https://www.youtube.com/watch?v=yLxKM_YYTco) are all fun. [Watch the River Run](https://www.youtube.com/watch?v=NF0xFSQzHgw) is an original composition by Theo, and [Black Mt. Lullaby/Keep Your Dirty Lights On](https://www.youtube.com/watch?v=YTE9J-m4Py4) are a poignant pair of stories about the damage that mining wrought on the Appalachian region. (Theo and Brenna [are making a go at the professional music scene](https://www.youtube.com/watch?v=OVKl9rYU09w), if you want to follow their work further.) 
+
+If poetry is more your speed, you might [explore the world of Affrilachia](https://magazine.berea.edu/berea-in-the-community/affrilachian-roots/).   
+
+we are the amen
+
+in church hill downs
+
+the mint
+
+in the julep
+
+we put the heat
+
+in the hotbrown
+
+and
+
+gave it color
+
+indeed
+
+some of the bluegrass
+
+is black
+
+* Frank X Walker, from Kentucke  
+
+Wishing you a restful weekend,
+
+Princess, Ron, Alex, Amy, & Matt
+
 ## 2/11/21
 
 Hi folks, 
