@@ -30,10 +30,9 @@ Hi folks,
 
 As Matt’s time on the project winds down (😭), we’re thrilled to welcome Ron Bronson back to the CMS world to pick up the Learning Cohort mantle with Princess (some of you may remember Ron from a few early stints of content strategy magic on eAPD)!
 
-
 Meanwhile, we hit a big milestone in our service design work this week, arriving at an initial roadmap for CMS’s next 6 months of oversight improvement work — nice work, team!
 
-
+![](https://raw.githubusercontent.com/CMSgov/CMCS-DSG-DSS-Oversight/master/healthtracker_assets/Screen%20Shot%202021-03-29%20at%202.53.07%20PM.png)
 
 
 **Completed**
