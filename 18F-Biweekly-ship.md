@@ -17,7 +17,7 @@ We’re looking forward to getting rolling with another cohort on the SOMD cours
 * “Eating our own dogfood” by using our updated project brief template and 30-minute pitch process to decide which initiative the service design team should take on next.
 
 **Extracurricular reading**
-This article from the online magazine on technology Real Life contemplates the perils of predictive writing. 
+This article from the online magazine on [technology _Real Life_ contemplate the perils of predictive writing.](https://reallifemag.com/recommended-writing/) 
 
 
 All the best,
