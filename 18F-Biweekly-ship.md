@@ -24,8 +24,39 @@ All the best,
 
 Alex, Amy, & Ron
 
+## 1/14/21
+Welcome back from winter holidays — we’re excited for what 2021 has in store! 
 
+Since our last update, we completed a milestone for the SO, MD content — each of the 21 rows in the Health Rubric now has a corresponding lesson and content to support it! This means that State Officers can dig into the Health Rubric at any point and learn more about the concept behind it and allow future learning cohorts to dig into specific topics they may be interested in. 
 
+In the MES Oversight Service Design world, we cleaned up our shared vision of the future and have conducted 5 feedback interviews with State Officers, EVV policy experts, and state staff. These conversations have helped us identify improvements and understand how some of our ideas might play out in implementation. Below are some insights from our research: 
+
+**Completed**
+* Launched Course 2 with the current learning cohort, woo hoo!
+* Completed lesson content covering every signal in the Health Rubric — a big milestone!
+* Continued conversations around SO, MD hosting and identified a path forward for the near term 
+* Drafted documents to support ongoing maintenance of the SO, MD content
+* Cleaned up and iterated on the combined MES Oversight Future Blueprint from our 12/16 workshop (first draft attached as a PDF - updates based on the feedback above to come next week!)
+* Conducted and synthesized feedback from 5 interviews about the Future Blueprint
+
+**Upcoming**
+* Over the coming weeks we will be operating at reduced capacity to ensure we can meet our current commitments while we wait for our new agreement to be signed. The priorities for the coming weeks include: 
+* Doing an editing pass through the SO, MD content focused on consistency
+* Pairing with Nick to transition the SO, MD content to CMS’s environment 
+* Mapping ongoing and future efforts to the MES Oversight Future Blueprint
+* Prepping for and facilitating the 1/28 Service Design workshop with the goal of walking away with a roadmap of prioritized work for the next few months
+
+**Upcoming OOO time**
+Princess is out 1/15
+Amy is out 1/22
+Alex & Amy are in trainings 1/26 & 27
+
+**Weekend reading**
+
+The world feels like a lot these days - we wish you some time this weekend for things that feel inspiring and rejuvenating. A few resources our team finds little moments of joy include 1000awesomethings.com (for those more inclined to read) and StoryCorps (for those more inclined to listen). 
+
+Wishing you a restful long weekend, 
+Princess, Matt, Amy & Alex
 
 
 ## 12/23/20
