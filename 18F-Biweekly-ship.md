@@ -45,19 +45,19 @@ Next week we’ll be at the penultimate lesson for Course 2, woo hoo! State Offi
 The service design core team will be refining the details of our oversight improvement roadmap and bringing that back to the wider feedback group for input
 
 **Weekend reading**
-
 This isn’t quite “weekend reading,” but it’s a tool that an some engineer on our team recently learned about from colleagues in our content chapter, and that engineer is really excited about it. It’s called hemingwayapp (http://hemingwayapp.com/).
 
 What does that 👆paragraph look like in the app?
 
+![](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/Screen%20Shot%202021-03-29%20at%202.53.32%20PM.png)
 
 HemingwayApp helps you simplify your writing. If you are trying to write in plain language, this app (which runs in the browser only -- no server-side components) will help you keep things simple. We think “grade level” is a bit demeaning as a measure, so instead we encourage people to think of it as a “complexity measure.” If you get your writing down to a complexity of 6-8, you’re on the road to plain language!
 
 Here’s the first paragraph again, this time plain-language-ified:
 
+![](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/blob/master/healthtracker_assets/Screen%20Shot%202021-03-29%20at%202.53.42%20PM.png)
 
 SO GOOD! (I suspect sentence three would do well to eliminate the double use of “it,” and instead have an explicit subject… but, we’ll leave that as an exercise for the reader… 😀)
-
 
 Aspiring to concision, 
 Amy, Alex, Princess, Ron, & Matt
