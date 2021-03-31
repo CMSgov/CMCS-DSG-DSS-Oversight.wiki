@@ -9,9 +9,9 @@ Technology and information are enabling forces for the effective operation and i
 
 In the past 2 years, DSS’s MES Team has been working to shift our approach to overseeing state & territorial support toward a more outcomes-oriented approach, to ensure the funding investments we make in these systems directly improve outcomes for the Medicaid program and its end users. 
 
-To facilitate this shift, we have a number of related initiatives working on multiple angles of this problem space simultaneously. Over the past few months, the MES Team has been working to articulate that clear vision of the future and a set of tools and resources to support increased alignment between initiatives moving forward, rooted in the understanding that all of these initiatives will be experienced by our end users as connected parts of one holistic service experience, and need to be designed and rolled out accordingly. 
+To facilitate this shift, we have a number of related initiatives working on multiple angles simultaneously. Over the past few months, the MES Team has been working to articulate that clear vision of the future and a set of tools and resources to support increased alignment between initiatives moving forward, rooted in the understanding that all of these initiatives will be experienced by our end users as connected parts of one holistic service experience, and need to be designed and rolled out accordingly. 
 
-The following outlines the practices and tools we’ll use to maintain alignment moving forward to ensure the best chances of success.  
+The following outlines the practices and tools we’ll use to maintain alignment moving forward to ensure the best chances of success. 
 
 ## How we’ll stay aligned 
 
@@ -19,17 +19,17 @@ The MES leadership team will be supporting the CMS Product Owners (POs) of each 
 
 ### 1/ Providing an “alignment toolkit” of resources and tools to maintain ongoing alignment to our future vision and each other 
 
-* MES Oversight Future Blueprint: This blueprint outlines the desired future state of the overall MES Oversight service experience. It depicts CMS’s vision of where all this work is headed, and should be the guiding star for each initiative’s work.  
+* [MES Oversight Future Blueprint](https://cmsbox.app.box.com/file/788610723535?s=q4he5nhn2ucxlon9cs1rmtx1x1pxypr8): This blueprint outlines the desired future state of the overall MES Oversight service experience. It depicts CMS’s vision of where all this work is headed, and should be the guiding star for each initiative’s work.  
 
-* MES Oversight Design Principles: These design principles should help guide each initiative in shaping their approach to ensure consistency and shared priorities.  
+* [MES Oversight Design Principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles): These design principles should help guide each initiative in shaping their approach to ensure consistency and shared priorities.  
 
-  * Design Principles implementation guide: This guide gives more concrete examples of how to apply the design principles in different scenarios, and what they might look like “in practice,” to help make the principles more actionable for initiative teams. 
+  * [Design Principles implementation guide](https://cmsbox.app.box.com/file/788612407160?s=icq7ivay9z9x0ls3fph4tz3vrlvq5lwl): This guide gives more concrete examples of how to apply the design principles in different scenarios, and what they might look like “in practice,” to help make the principles more actionable for initiative teams. 
 
-* Project brief template: we expect each initiative to maintain an up-to-date project brief that concisely captures the overall goals and trajectory of the initiative, as well as the scope and “definition of done” of the current milestone.  
+* [Project brief template](https://cmsbox.app.box.com/file/788611054234?s=eqooq45z5m0id4ehvv8niizaktston3f): we expect each initiative to maintain an up-to-date project brief that concisely captures the overall goals and trajectory of the initiative, as well as the scope and “definition of done” of the current milestone.  
 
-* Content style guide: This resource should help ensure tone and framing feels consistent across initiatives, so that users experience different aspects of MES oversight as connected pieces of one cohesive service experience. 
+* [Content style guide](https://cmsbox.app.box.com/file/793773561276): This resource should help ensure tone and framing feels consistent across initiatives, so that users experience different aspects of MES oversight as connected pieces of one cohesive service experience. 
 
-* Glossary of common terms: This glossary will ensure different initiatives are using the same words to mean the same things, to minimize potential confusion for end users. 
+* [Glossary of common terms](https://cmsbox.app.box.com/file/788612654679): This glossary will ensure different initiatives are using the same words to mean the same things, to minimize potential confusion for end users. 
 
 ## 2/ Centralizing information about each initiative and any planned roll-outs/releases for visibility across initiative teams 
 
