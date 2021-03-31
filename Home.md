@@ -5,12 +5,78 @@ The Division of State Systems is actively working to streamline and improve over
 ## Our North Star
 Technology and information are enabling forces for the effective operation and integrity of Medicaid and CHIP, empowering excellent service delivery by CMCS to states, data-informed federal program operation and oversight, supportive partnerships with providers and most importantly, nurturing the health and stability of people served by the program.
 
-## Current Initiatives
+## Staying aligned in our efforts to improve MES oversight 
+
+In the past 2 years, DSS’s MES Team has been working to shift our approach to overseeing state & territorial support toward a more outcomes-oriented approach, to ensure the funding investments we make in these systems directly improve outcomes for the Medicaid program and its end users. 
+
+To facilitate this shift, we have a number of related initiatives working on multiple angles of this problem space simultaneously. Over the past few months, the MES Team has been working to articulate that clear vision of the future and a set of tools and resources to support increased alignment between initiatives moving forward, rooted in the understanding that all of these initiatives will be experienced by our end users as connected parts of one holistic service experience, and need to be designed and rolled out accordingly. 
+
+The following outlines the practices and tools we’ll use to maintain alignment moving forward to ensure the best chances of success.  
+
+## How we’ll stay aligned 
+
+The MES leadership team will be supporting the CMS Product Owners (POs) of each in-flight initiative to stay aligned with each other and with the overall future vision & design principles on an ongoing basis. The following is how we’re planning to do that:  
+
+### 1/ Providing an “alignment toolkit” of resources and tools to maintain ongoing alignment to our future vision and each other 
+
+* MES Oversight Future Blueprint: This blueprint outlines the desired future state of the overall MES Oversight service experience. It depicts CMS’s vision of where all this work is headed, and should be the guiding star for each initiative’s work.  
+
+* MES Oversight Design Principles: These design principles should help guide each initiative in shaping their approach to ensure consistency and shared priorities.  
+
+  * Design Principles implementation guide: This guide gives more concrete examples of how to apply the design principles in different scenarios, and what they might look like “in practice,” to help make the principles more actionable for initiative teams. 
+
+* Project brief template: we expect each initiative to maintain an up-to-date project brief that concisely captures the overall goals and trajectory of the initiative, as well as the scope and “definition of done” of the current milestone.  
+
+* Content style guide: This resource should help ensure tone and framing feels consistent across initiatives, so that users experience different aspects of MES oversight as connected pieces of one cohesive service experience. 
+
+* Glossary of common terms: This glossary will ensure different initiatives are using the same words to mean the same things, to minimize potential confusion for end users. 
+
+## 2/ Centralizing information about each initiative and any planned roll-outs/releases for visibility across initiative teams 
+
+We believe that working in the open as much as possible and keeping information needed for alignment in centrally-accessible spaces will empower initiative teams to stay aligned with the big picture and how their work relates to other in-flight initiatives, minimizing the amount of manual or duplicative work CMS POs will need to do to facilitate that alignment.   
+
+We’re tracking the prioritization and high-level progress of different initiatives in our internal SharePoint, as well as maintaining a prioritized backlog of the initiatives we’d like to tackle next. We’ll update the following table as needed, and review it quarterly. 
+
+### Current Initiatives
 
 | **Project Name** | **Description** | **Partner Lead** | **Project Brief** | **More Info** |
 | --- | --- | --- | --- | --- |
 | eAPD| [description from brief here] | Fearless | [brief link] | [repo or other link] |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 
 
-[Project Board Snapshot goes here 👆]
+Last updated: [date] 
+
+[Placeholder for link to release schedule] 
+
+## 3/ Hosting biweekly, cross-initiative demos 
+
+To keep each other in the loop, MES Team leadership will host a biweekly meeting with the CMS PO + contractor lead (so, 2 people max) from each in-flight initiative to share demonstrations of in-flight work and surface any needs for cross-team collaboration in the coming sprint.  
+
+The structure of the meeting can shift week to week as needed, but as a default, the rough structure of this meeting will be as follows, with different initiatives rotating who will be demoing each time: 
+
+* 5-8 mins: demo of latest work from one initiative 
+  * 10-15 mins: questions and discussion of 1st demo 
+* 5-8 mins: demo of latest work from another initiative 
+  * 10-15 mins: questions and discussion of 2nd demo 
+* 10 mins: any updates for that any of the other teams want to give each other, or blockers/things they need to flag to follow up on outside this meeting.
+
+## 4/ Updating project briefs and revisiting initiative next steps quarterly 
+
+To ensure we continue working iteratively and are free to respond to new information quickly, we will be asking teams to break their work down into time-bound milestones, with clear outcomes and definitions of done for each milestone. When the end of a milestone is approaching, we’ll be checking in with teams and reprioritizing work as follows:  
+* CMS POs and stakeholders will meet to confirm near-term vision, update priorities, and identify if any initiatives may need to be spun up or down accordingly. 
+* MES leadership will work with each PO and the partner/vendor lead to review the outcomes of the current milestone and define the next. 
+* MES leadership and the CMS PO will confirm skill mix needed to support new milestone and work with partners/vendors to adjust staffing accordingly if needed. 
+
+
+
+
 
