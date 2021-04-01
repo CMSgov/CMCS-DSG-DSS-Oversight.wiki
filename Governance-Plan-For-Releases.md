@@ -1,21 +1,5 @@
 # Governance Plan for MES Oversight Work
 
-
-## Orange/Engagement Workstream Objective:
-
-Improve capabilities of State Officers (SOs) to approve, monitor, and certify state Medicaid IT investments.
-
-## Key Results:
-
-* We have an established process for governance (planning, creation, testing, publishing, and updating) of information about new oversight practices for SOs and states
-* 100% of SOs report that they have the resources &amp; knowledge they need to adopt new oversight practices
-* 100% of SOs report the information about new oversight practices is consistent
-* 100% of state officers can explain how the oversight model is changing and why (Change Management)
-* 100% of information from Health and Certification work streams has been tested with states / SOs before publishing
-* States are aware of what's expected of them to comply with new oversight practices (&amp; have a venue for providing feedback and process improvement recommendations)
-
-##
-
 ## Order of Operations for Content Development &amp; Roll-out to State Officers
 
 1. Work group(s) develops initial/draft material or concept
