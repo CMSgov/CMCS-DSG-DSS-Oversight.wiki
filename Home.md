@@ -45,7 +45,7 @@ We’re tracking the prioritization and high-level progress of different initiat
 | Learning Cohorts| --- | 18F | --- | --- |
 | Outcomes Based Planning| --- |MITRE | --- | --- |
 | SMC Rollout | --- | MITRE | --- | --- |
-| HITECH-TMSIS Impact Analysis | --- | Urban | --- | --- |
+| HITECH & TMSIS Impact Analysis | --- | Urban | --- | --- |
 | --- | --- | --- | --- | --- |
 
 ### Initiative Backlog:
