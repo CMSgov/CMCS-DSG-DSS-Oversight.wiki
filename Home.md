@@ -59,8 +59,6 @@ We’re tracking the prioritization and high-level progress of different initiat
 | MES APD Template | --- | --- | --- | --- |
 | Risk Assessment Tool | --- | --- | --- | --- |
 
-[Placeholder for link to release schedule] 
-
 ## 3/ Hosting biweekly, cross-initiative demos 
 
 To keep each other in the loop, MES Team leadership will host a biweekly meeting with the CMS PO + contractor lead (so, 2 people max) from each in-flight initiative to share demonstrations of in-flight work and surface any needs for cross-team collaboration in the coming sprint.  
