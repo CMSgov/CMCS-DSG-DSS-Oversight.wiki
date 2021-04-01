@@ -37,23 +37,27 @@ We believe that working in the open as much as possible and keeping information 
 
 We’re tracking the prioritization and high-level progress of different initiatives in our internal SharePoint, as well as maintaining a prioritized backlog of the initiatives we’d like to tackle next. We’ll update the following table as needed, and review it quarterly. 
 
-### Current Initiatives
+### Current Initiatives:
 
 | **Project Name** | **Description** | **Partner Lead** | **Project Brief** | **More Info** |
 | --- | --- | --- | --- | --- |
 | eAPD| [description from brief here] | Fearless | [brief link] | [repo or other link] |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- |
+| Learning Cohorts| --- | 18F | --- | --- |
+| Outcomes Based Planning| --- |MITRE | --- | --- |
+| SMC Rollout | --- | MITRE | --- | --- |
 | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | --- |
 
+### Initiative Backlog:
 
-Last updated: [date] 
+| **Project Name** | **Description** | **Partner Lead** | **Project Brief** | **More Info** |
+| --- | --- | --- | --- | --- |
+| MES Dashboard | --- | --- | --- | --- |
+| Outcomes Github Repo | --- | --- | --- | --- |
+| Health Tracker | --- | --- | --- | --- |
+| Medicaid.gov Redesign | --- | --- | --- | --- |
+| MES APD Template | --- | --- | --- | --- |
+| Risk Assessment Tool | --- | --- | --- | --- |
 
 [Placeholder for link to release schedule] 
 
