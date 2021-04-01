@@ -1,7 +1,7 @@
 # DSG Oversight Table of Contents
 
 - [Wiki home](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki)
-- [[Governance Plan Information Release]]
+- [[Governance Plan For Releases]]
 - [MES Oversight Future Blueprint](https://cmsbox.app.box.com/file/788610723535?s=q4he5nhn2ucxlon9cs1rmtx1x1pxypr8)
 - [MES Oversight Design Principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles)
   - [Design Principles implementation guide](https://cmsbox.app.box.com/file/788612407160?s=icq7ivay9z9x0ls3fph4tz3vrlvq5lwl)
