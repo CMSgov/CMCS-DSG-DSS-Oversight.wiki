@@ -1,3 +1,35 @@
+## 4/2/21
+
+Hello team,  
+
+Spring is in the air! We spent the last few weeks finalizing plans and prep work and are on track to kick off a new SOMD cohort and select a new focus for the Service Design core team with the new season in the coming weeks. In addition, we've been outlining how we will track and measure success as we look forward. In the coming weeks we hope to get into the details with you.   
+
+Completed
+
+* Defined the [timeline for the next SOMD cohort ](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/Next-Steps-for-State-Officer,-M.D.-(Mar.-2021))
+* Met with our State Officer co-facilitators this week to prep for the next SOMD cohort kickoff
+* Reviewed the SOMD kickoff and first lessons for opportunities to incorporate feedback
+* Updated the SOMD site with suggestions from our team and co-facilitators
+* Drafted a project brief for the MES Data Strategy work for service design team consideration
+* Agreed on[our timeline](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Service-Design) for collecting Project Briefs and selecting the next focus for the Service Design team
+* Worked with Nick to publish the [Service Design Alignment Toolkit on Github](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki)  
+
+Upcoming
+
+* Kicking off the next SOMD cohort with 6 new State Officers on 4/6!!
+* Finalizing proposal project briefs, shaping the pitch process, and selecting our next focus for the Service Design team 
+* Defining engagement success signals and metrics with the CMS team  
+
+
+Extracurricular reading
+
+This week the 18F Public Benefits Portfolio published[a blog post](https://18f.gsa.gov/2021/03/31/18f-public-benefits-portfolio-reflects-on-the-last-year/)recapping what we've been up to for the last 12 months. It features the work we've done together with CMS as well as partners like ACF, and SNAP. Check it out and celebrate what a crazy and exciting year it was with us!   
+  
+
+All the best,
+
+Alex, Amy, & Ron
+
 ## 3/22/21
 
 Another two weeks in the books! Princess wrapped up her time on the project, and we’re SO grateful for her incredible work — thank you and we’ll miss you, Princess! 
