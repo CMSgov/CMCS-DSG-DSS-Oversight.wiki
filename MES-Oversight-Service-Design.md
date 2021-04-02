@@ -38,8 +38,8 @@ This approach will be grounded in Medicaid program outcomes, measures, and KPIs,
 |  Week of Feb 1   |   <ul><li> Clean up roadmap</li> <li> Further scoping on prioritized initiatives </li></ul>|
 |  Feb 8-Mar 12  |   <ul><li> Outline approach for maintaining ongoing alignment across prioritized initiatives </li></ul>|
 |  Week of Mar 15   |   <ul><li> Develop initial "alignment toolkit" to support ongoing alignment across prioritized initiatives, & package together on the Github wiki </li></ul>|
-|  Weeks of Mar 22 & 29   |   <ul><li> Begin using alignment toolkit with initiative POs, collecting Project Briefs + definitions of done; spin up Project Briefs for two potential new initiatives to "pitch" for prioritization </li></ul>|
-|  Weeks of Apr 5   |   <ul><li> Complete collection of initiative Project Briefs + definitions of done; "pitch" two potential initiatives to a review panel to decide which one the service design core team should tackle next </li></ul>|
+|  Weeks of April 5   |   <ul><li> Begin using alignment toolkit with initiative POs, collecting Project Briefs + definitions of done; spin up Project Briefs for two potential new initiatives to "pitch" for prioritization </li></ul>|
+|  Weeks of Apr 12   |   <ul><li> Complete collection of initiative Project Briefs + definitions of done; "pitch" two potential initiatives to a review panel to decide which one the service design core team should tackle next </li></ul>|
 |  Week of Apr 12   |   <ul><li> Staff and begin work on the new initiative </li></ul>|
 | <img width="250"> | &nbsp; | 
 
