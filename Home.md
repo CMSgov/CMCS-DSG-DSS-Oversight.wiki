@@ -39,25 +39,25 @@ We’re tracking the prioritization and high-level progress of different initiat
 
 ### Current Initiatives:
 
-| **Project Name** | **Description** | **Partner Lead** | **Project Brief** | **More Info** |
-| --- | --- | --- | --- | --- |
-| eAPD| [description from brief here] | Fearless | [brief link] | [repo or other link] |
-| Learning Cohorts| --- | 18F | --- | --- |
-| Outcomes Based Planning| --- |MITRE | --- | --- |
-| SMC Rollout | --- | MITRE | --- | --- |
-| HITECH & TMSIS Impact Analysis | --- | Urban | --- | --- |
-| --- | --- | --- | --- | --- |
+| **Project Brief Link** | **Description** | **Partner Lead** | **More Info** |
+| --- | --- | --- | --- |
+| [eAPD](https://cmsbox.app.box.com/file/792835452836)| [description from brief here] | Fearless | [repo or other link] |
+| [Learning Cohorts](https://cmsbox.app.box.com/file/797019393670)| --- | 18F | --- |
+| [Outcomes Based Planning](https://cmsbox.app.box.com/file/797021495023)| --- |MITRE | --- |
+| [SMC Rollout](https://cmsbox.app.box.com/file/797020875727) | --- | MITRE | --- |
+| [HITECH & TMSIS Impact Analysis](https://cmsbox.app.box.com/file/797022913076) | --- | Urban | --- |
+| --- | --- | --- | --- |
 
 ### Initiative Backlog:
 
-| **Project Name** | **Description** | **Partner Lead** | **Project Brief** | **More Info** |
-| --- | --- | --- | --- | --- |
-| MES Dashboard | --- | --- | --- | --- |
-| Outcomes Github Repo | --- | --- | --- | --- |
-| Health Tracker | --- | --- | --- | --- |
-| Medicaid.gov Redesign | --- | --- | --- | --- |
-| MES APD Template | --- | --- | --- | --- |
-| Risk Assessment Tool | --- | --- | --- | --- |
+| **Project Brief Link** | **Description** | **Partner Lead** | **More Info** |
+| --- | --- | --- | --- |
+| MES Dashboard | --- | --- | --- |
+| Outcomes Github Repo | --- | --- | --- |
+| Health Tracker | --- | --- | --- |
+| Medicaid.gov Redesign | --- | --- | --- |
+| MES APD Template | --- | --- | --- |
+| Risk Assessment Tool | --- | --- | --- |
 
 ## 3/ Hosting monthly, cross-initiative demos 
 
