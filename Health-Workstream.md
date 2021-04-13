@@ -24,7 +24,11 @@ Success for this project is improved insight for State Officers into the health 
 
 This is a continuation of the partnership between 18F and CMS started in 2016. 
 
-## What we're building
+## What we're working on
 
 ### [[MES Health Tracker]]
 We are developing a standard approach to **continuously assess and visualize the health of states’ Medicaid Enterprise Systems (MES)** and the individual components that comprise them, to **empower CMS to make consistent and informed decisions** about when & where to direct technical assistance & future investment to measurably improve outcomes for Medicaid beneficiaries, providers, and administrators.
+
+### [[State Officer, MD]]
+
+To support the culture shift represented by the MES Health Tracker, we launched "State Officer, M.D." (SO, M.D.), a discussion-based professional development program for the State Officer teeam. The SO, M.D. courses are structured around the 21 rows/health signals specified in the Health Tracker, with each lesson mapping to a particular health signal. 
