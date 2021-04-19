@@ -53,7 +53,7 @@ We’re tracking the prioritization and high-level progress of different initiat
 
 | **Project Brief Link** | **Description** | **Partner Lead** | **More Info** |
 | --- | --- | --- | --- |
-| MES Dashboard | --- | --- | --- |
+| MES Dashboard/Portfolio/SPoTT | --- | --- | --- |
 | Health Tracker | --- | --- | --- |
 | Medicaid.gov Redesign | --- | --- | --- |
 | MES APD Template | --- | --- | --- |
