@@ -46,6 +46,7 @@ We’re tracking the prioritization and high-level progress of different initiat
 | [Outcomes Based Planning](https://cmsbox.app.box.com/file/797021495023)| --- |MITRE | --- |
 | [SMC Rollout](https://cmsbox.app.box.com/file/797020875727) | --- | MITRE | --- |
 | [HITECH & TMSIS Impact Analysis](https://cmsbox.app.box.com/file/797022913076) | --- | Urban | --- |
+| [Outcomes Github Repo](https://cmsbox.app.box.com/file/792893702584) | The Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related artifacts.  | 18F | --- |
 | --- | --- | --- | --- |
 
 ### Initiative Backlog:
@@ -53,7 +54,6 @@ We’re tracking the prioritization and high-level progress of different initiat
 | **Project Brief Link** | **Description** | **Partner Lead** | **More Info** |
 | --- | --- | --- | --- |
 | MES Dashboard | --- | --- | --- |
-| Outcomes Github Repo | --- | --- | --- |
 | Health Tracker | --- | --- | --- |
 | Medicaid.gov Redesign | --- | --- | --- |
 | MES APD Template | --- | --- | --- |
