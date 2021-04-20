@@ -19,8 +19,6 @@ The MES leadership team will be supporting the CMS Product Owners (POs) of each 
 
 ### 1/ Providing an “alignment toolkit” of resources and tools to maintain ongoing alignment to our future vision and each other 
 
-* [MES Oversight Future Blueprint](https://cmsbox.app.box.com/file/788610723535?s=q4he5nhn2ucxlon9cs1rmtx1x1pxypr8): This blueprint outlines the desired future state of the overall MES Oversight service experience. It depicts CMS’s vision of where all this work is headed, and should be the guiding star for each initiative’s work.  
-
 * [MES Oversight Design Principles](https://github.com/CMSgov/CMCS-DSG-DSS-Oversight/wiki/MES-Oversight-Design-Principles): These design principles should help guide each initiative in shaping their approach to ensure consistency and shared priorities.  
 
   * [Design Principles implementation guide](https://cmsbox.app.box.com/file/788612407160?s=icq7ivay9z9x0ls3fph4tz3vrlvq5lwl): This guide gives more concrete examples of how to apply the design principles in different scenarios, and what they might look like “in practice,” to help make the principles more actionable for initiative teams. 
