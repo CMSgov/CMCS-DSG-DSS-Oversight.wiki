@@ -39,7 +39,7 @@ We’re tracking the prioritization and high-level progress of different initiat
 
 | **Project Brief Link** | **Description** | **Partner Lead** | **More Info** |
 | --- | --- | --- | --- |
-| [eAPD](https://cmsbox.app.box.com/file/792835452836)| [description from brief here] | Fearless | [repo or other link] |
+| [eAPD](https://cmsbox.app.box.com/file/792835452836)| [description from brief here] | Fearless | [eAPD GitHub Repo](https://github.com/CMSgov/eAPD/wiki) |
 | [Learning Cohorts](https://cmsbox.app.box.com/file/797019393670)| --- | 18F | --- |
 | [Outcomes Based Planning](https://cmsbox.app.box.com/file/797021495023)| --- |MITRE | --- |
 | [SMC Rollout](https://cmsbox.app.box.com/file/797020875727) | --- | MITRE | --- |
