@@ -41,7 +41,7 @@ We’re tracking the prioritization and high-level progress of different initiat
 | --- | --- | --- | --- |
 | [eAPD](https://cmsbox.app.box.com/file/792835452836)| [description from brief here] | Fearless | [eAPD GitHub Repo](https://github.com/CMSgov/eAPD/wiki) |
 | [Learning Cohorts](https://cmsbox.app.box.com/file/797019393670)| --- | 18F | --- |
-| [Outcomes Based Planning](https://cmsbox.app.box.com/file/797021495023)| --- |MITRE | --- | OBP provides templates (and MITRE/State Officer support) for states to kick off and guide their planning process for their next major MES initiative, with the State Officer riding shotgun in the process, intended to lead to better APDs and faster approvals. One state pilot is complete, another underway, and another about to begin. | MITRE| --- |
+| [Outcomes Based Planning](https://cmsbox.app.box.com/file/797021495023)| OBP provides templates (and MITRE/State Officer support) for states to kick off and guide their planning process for their next major MES initiative, with the State Officer riding shotgun in the process, intended to lead to better APDs and faster approvals. One state pilot is complete, another underway, and another about to begin. | --- |MITRE | --- |
 | [SMC Rollout](https://cmsbox.app.box.com/file/797020875727) | --- | MITRE | --- |
 | [HITECH & TMSIS Impact Analysis](https://cmsbox.app.box.com/file/797022913076) | --- | Urban | --- |
 | [Outcomes Github Repo](https://cmsbox.app.box.com/file/792893702584) | The Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related artifacts.  | 18F | --- |
