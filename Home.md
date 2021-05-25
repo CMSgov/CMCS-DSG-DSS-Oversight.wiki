@@ -42,20 +42,19 @@ We’re tracking the prioritization and high-level progress of different initiat
 | [eAPD](https://cmsbox.app.box.com/file/792835452836)| As a core function of the MACProsuite, the eAPD system will serve as a singular, streamlined portal for state, federal, and associated partners to develop, review, track, analyze, and share APD, contract submissions, and data to improve accountability and outcomes associated with the State’s Medicaid business needs. The system will be developed and maintained through continuous integration/continuous delivery methods with a loosely coupled architecture connected by Application Programming Interfaces (APIs). | Fearless | [eAPD GitHub Repo](https://github.com/CMSgov/eAPD/wiki) |
 | [Learning Cohorts](https://cmsbox.app.box.com/file/797019393670)| In support of the effort toward a more consistent and outcomes-oriented approach, the Health Learning Cohorts and State Officer, M.D. site are designed to support a cultural shift and empower State Officers to monitor and ask critical questions about state systems as they are being developed.  | 18F | --- |
 | [Outcomes Based Planning](https://cmsbox.app.box.com/file/797021495023)| When piloted successfully by a couple states, templates, and guides for Outcomes-Based Planning (OBP) will be made available to all states as an optional resource - (1) to guide their planning process for their next major MES initiative, and (2) to have the DSG State Officer riding shotgun in the process.This will facilitate more efficient and useful APD development by states, faster approvals by CMS, and ultimately better MES project outcomes.  | MITRE | --- |
-| [SMC Rollout](https://cmsbox.app.box.com/file/797020875727) | --- | MITRE | --- |
+| [SMC Rollout](https://cmsbox.app.box.com/file/797020875727) | The new Streamlined Modular Certification (SMC) approach replaces MECT and MEET, and those processes and toolkits will be retired with the release of the Streamlining Modular Certification CMS Informational Bulletin (CIB) and related CIB Guidance document, which provides more information regarding the streamlined certification process.   | MITRE | --- |
 | [HITECH & TMSIS Impact Analysis](https://cmsbox.app.box.com/file/797022913076) | As part of the HITECH Act and SUPPORT Act Technical Assistance to States contract with CMS, Urban Institute researchers on the Medicaid Enterprise Team are conducting Medicaid claims data analysis to describe participation in and assess outcomes associated with the Medicaid EHR Incentive and Medicaid Promoting Interoperability (PI) programs. This analysis will be the first to assess outcomes associated with provider participation in the PI programs by comparing characteristics and quality of care for Medicaid beneficiaries seen by providers participating in the programs to those seen by non-participating providers.  | Urban | --- |
 | [Outcomes Github Repo](https://cmsbox.app.box.com/file/792893702584) | The Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related artifacts.  | 18F | --- |
 | [MES Dashboard/ Portfolio/ SPoTT](https://cmsbox.app.box.com/file/790653254293) | This initiative seeks to establish a single, central dashboard that prioritizes displaying the data necessary to inform the MES team’s most critical decisions, that pulls from healthy sustainable data sources to ensure accuracy & reliability.   | MITRE| --- |
 | --- | --- | --- | --- |
 
-### Initiative Backlog:
-
-| **Project Brief Link** | **Description** | **Partner Lead** | **More Info** |
-| --- | --- | --- | --- |
-| Health Tracker | --- | --- | --- |
-| Medicaid.gov Redesign | --- | --- | --- |
-| MES APD Template | --- | --- | --- |
-| Risk Assessment Tool | --- | --- | --- |
+### Initiative Backlog (Projects that we haven't yet started):
+| Initiative Backlog |
+| --- |
+| Health Tracker | 
+| Medicaid.gov Redesign |
+| Risk Assessment Tool |
+| Workflow Future Development |
 
 ## 3/ Hosting monthly, cross-initiative demos 
 
