@@ -60,14 +60,12 @@ We’re tracking the prioritization and high-level progress of different initiat
 
 To keep each other in the loop, MES Team leadership will host a monthly meeting with the CMS PO + contractor lead (so, 2 people max) from each in-flight initiative to share demonstrations of in-flight work and surface any needs for cross-team collaboration in the coming sprint.  
 
-The structure of the meeting can shift week to week as needed, but as a default, the rough structure of this meeting will be as follows, with different initiatives rotating who will be demoing each time: 
+The structure of the meeting can shift as needed, but as a default, the rough structure of this meeting will be as follows, with different initiatives rotating who will be demoing each time: 
 
-* 5-8 mins: demo of latest work from one initiative 
+* 5-10 mins: demo of latest work from one initiative 
   * 10-15 mins: questions and discussion of 1st demo 
-* 5-8 mins: demo of latest work from another initiative 
+* 5-10 mins: demo of latest work from another initiative 
   * 10-15 mins: questions and discussion of 2nd demo 
-* 5-8 mins: demo of latest work from another initiative 
-  * 10-15 mins: questions and discussion of 3rd demo 
 
 ## 4/ Updating project briefs and revisiting initiative next steps quarterly 
 
